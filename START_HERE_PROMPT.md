@@ -4,7 +4,7 @@ Written December 28, 2026. Paste this whole file into a new chat as the first me
 
 ---
 
-You are picking up **Booty Wars**, a single-player trading card game for grown-ups that I'm building as a private Claude artifact. Read this whole file before you touch anything. Then read `CARDS.md` (all 200 cards) and `FILES.md` (what every file is), both beside it. Don't start work until I give you a task. Some of what follows is finished, some is a trial, and some has never been run, and I've marked which is which.
+You are picking up **Booty Wars**, a single-player trading card game for grown-ups that I'm building as a private Claude artifact. Read this whole file before you touch anything. Then read `CARDS.md` (all 200 cards) and `FILES.md` (what every file is), both beside it. `PROJECT_SUMMARY.md` tells the story so far. Don't start work until I give you a task. Some of what follows is finished, some is a trial, and some has never been run, and I've marked which is which.
 
 ## 1. The game in short
 

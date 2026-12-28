@@ -14,6 +14,7 @@ A comic single-player trading card game, played dead straight. The world takes s
 | `seven_and_rares/`, `ready_seven/` | Repainted cards, before and after |
 | `symbols/`, `throne/`, `cutouts_to_redo/`, `screenshots/`, `notes/` | Rarity symbols, title art, cut-outs to fix, screenshots, notes |
 
+- [`PROJECT_SUMMARY.md`](PROJECT_SUMMARY.md): what the project is, what has happened so far, and where it stands
 - [`CARDS.md`](CARDS.md): all 200 cards
 - [`START_HERE_PROMPT.md`](START_HERE_PROMPT.md): the full state of the project
 - [`FILES.md`](FILES.md): what every file is

@@ -7,6 +7,7 @@ Made by script. Notes come from the first comment in each file. Paintings are li
 ### top level
 
 - `CARDS.md` (37 KB)
+- `PROJECT_SUMMARY.md` (9 KB): what the project is and what has happened
 - `START_HERE_PROMPT.md` (18 KB)
 
 ### cutouts_to_redo/
