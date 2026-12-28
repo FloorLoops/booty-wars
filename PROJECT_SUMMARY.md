@@ -53,7 +53,7 @@ Nobody in the game ever admits that anything is funny. Knights, duchesses, gondo
 - Nine cards were marked up. One was a keep: Petragund, Mother of Ranges (`gr16`). Eight were changes, Strixa's back above all. Her front was "much more preferred".
 - At 1:53 a.m. the maker decided that no single painting tool was good enough and that a combination was needed: one tool for the scene, one for the body, one for the face, joined by hand-made scripts. Repainting the whole deck that way was estimated at $155 to $200. It hasn't been done.
 - A minute later he parked the slap and jiggle movement, because the deck probably needed repainting first.
-- Trial repaints were made of a handful of cards, Strixa among them.
+- Trial repaints were made of a handful of cards, Strixa among them. The job ledger also has finished repaints for 37 more. They were never put on the page, and most aren't in this repo.
 - A new movement file was written. It has never been run in a browser.
 - A rule was fixed for the page: only the part you touch moves, and nothing moves by itself or when she's flipped.
 

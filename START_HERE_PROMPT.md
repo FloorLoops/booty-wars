@@ -172,7 +172,7 @@ Her story, 109 words, written but not on the page:
 I send the text of each stage when I want it. Only these have been given so far.
 
 - **Stage 1, Strixa.** Faces, voice buttons, story and tests are done. Open: her back painting and touch movement.
-- **Stage 2, the seven.** `gr03`, `gr17`, `gr29`, `ma13`, `ma16`, `pe16`, `pi16`. Before and after pictures are in `seven_and_rares/`. **I haven't answered whether the afters go on the page.** Use the `ma13` version without the water. Corrected December 28: none of the seven afters is on the page, `pe16` included. For `ma16`, `pe16` and `pi16` the page shows the before. For `gr03`, `gr17`, `gr29` and `ma13` the page shows a third, older painting.
+- **Stage 2, the seven.** `gr03`, `gr17`, `gr29`, `ma13`, `ma16`, `pe16`, `pi16`. Before and after pictures are in `seven_and_rares/`. **I haven't answered whether the afters go on the page.** Use the `ma13` version without the water. Corrected December 28: none of the seven afters is on the page, `pe16` included. For `ma16`, `pe16` and `pi16` the page shows the before. For `gr03`, `gr17`, `gr29` and `ma13` the page shows the original painting, and the before and after are two states of a later repaint of a new scene.
 - **Stage 5, structural pass.** Rules, data and symbols are done in the trial. The rest is in section 12.
 - **Stage 7.** The deck styles Hard Power and The Merger are parked for it.
 
@@ -195,7 +195,9 @@ I send the text of each stage when I want it. Only these have been given so far.
 
 **Cut-outs that are wrong and need redoing:** pi12 ma30 st03 ma03 pe13 gr29 st14 gr03 gr17 ma13. Still to check: pe29 and pi17.
 
-**Found December 28, in the asset audit:** the masks for all 37 cards above don't fit the paintings on the page. They were cut for other paintings. See the flags in `ASSET_AUDIT/10_Masks.md`.
+**Checked December 28:** the page still shows the original painting for all 37 cards, and `repaint.js` lists none of them. But `paint/ledger.json` has at least one finished repaint job for every one of the 37 (57 finished jobs), and the working game's `zones.js` and the masks were traced on those repaints, not on the originals. So the masks and those outlines don't fit the page. The page's own `zones.js` and the circles in `paintings.js` do. `test/zones.py` only draws the circles, so it passes either way. The repaints themselves aren't in this repo, except the before and after of `gr03`, `gr17`, `gr29` and `ma13`.
+
+`cutouts_to_redo/st03.webp` is 186 bytes. It opens, at 2080 by 1664, and every pixel is black, so there's no cut-out in it.
 
 ## 12. What to do next
 
