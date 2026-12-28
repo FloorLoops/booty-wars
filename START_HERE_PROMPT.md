@@ -197,6 +197,8 @@ I send the text of each stage when I want it. Only these have been given so far.
 
 **Checked December 28:** the page still shows the original painting for all 37 cards, and `repaint.js` lists none of them. But `paint/ledger.json` has at least one finished repaint job for every one of the 37 (57 finished jobs), and the working game's `zones.js` and the masks were traced on those repaints, not on the originals. So the masks and those outlines don't fit the page. The page's own `zones.js` and the circles in `paintings.js` do. `test/zones.py` only draws the circles, so it passes either way. The repaints themselves aren't in this repo, except the before and after of `gr03`, `gr17`, `gr29` and `ma13`.
 
+`notes/the_37_split.md` proposes which of the 37 take the repaint and which keep the page.
+
 `cutouts_to_redo/st03.webp` is 186 bytes. It opens, at 2080 by 1664, and every pixel is black, so there's no cut-out in it.
 
 ## 12. What to do next
