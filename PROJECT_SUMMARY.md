@@ -69,7 +69,7 @@ The work was split into nine stages. Three have been worked on so far, and one h
 
 **Stage 2, the seven**
 - Before and after pictures were gathered for seven cards: `gr03`, `gr17`, `gr29`, `ma13`, `ma16`, `pe16` and `pi16`.
-- The after pictures are ready. The maker hasn't said yet whether they go on the page.
+- The after pictures are ready, and none of them is on the page. The maker hasn't said yet whether they go on the page.
 
 **The title picture**
 - It turned out to be missing. A throne was painted to be it, for about $0.56.

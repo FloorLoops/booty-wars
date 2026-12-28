@@ -12,6 +12,7 @@ A comic single-player trading card game, played dead straight. The world takes s
 | `game_in_progress/` | The working game: `game/` is rules and content, `site/` is screens, art and sound, `test/` is tests, `paint/` is picture tools |
 | `stage5_trial/` | A trial of the next rules: a third family of types, energy cards, joining any two monsters, and 19 new cards |
 | `seven_and_rares/`, `ready_seven/` | Repainted cards, before and after |
+| `ASSET_AUDIT/` | One row for every picture file: pose, coverage, proportions, colors, line, conflicts |
 | `symbols/`, `throne/`, `cutouts_to_redo/`, `screenshots/`, `notes/` | Rarity symbols, title art, cut-outs to fix, screenshots, notes |
 
 - [`PROJECT_SUMMARY.md`](PROJECT_SUMMARY.md): what the project is, what has happened so far, and where it stands

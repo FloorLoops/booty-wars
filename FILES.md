@@ -404,3 +404,7 @@ In `on_the_page/art/` (full size) and `on_the_page/art/s/` (small). 60 files eac
 - Steel: `st01` to `st30`, 17.3 MB
 
 The 19 new Leather, Scale and Fur cards have no painting yet.
+
+## Asset audit
+
+`ASSET_AUDIT/`: `00_SPEC.md` has the rules and naming, `01` to `10` are the sheets, `contact_sheets/` has the pictures they were read from.

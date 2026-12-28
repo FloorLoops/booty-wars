@@ -59,6 +59,7 @@ This is the public copy. Private ids and download links are taken out.
 - `cutouts_to_redo/`: ten wrong movement cut-outs, moved out of the way, not deleted.
 - `throne/`: the title painting at full size.
 - `ready_seven/`: the seven "after" pictures at page size. Not on the page.
+- `ASSET_AUDIT/`: one row for each of the 609 picture files, on ten sheets. The rules are in `00_SPEC.md`.
 - `notes/` and `screenshots/`.
 
 ### Two traps
@@ -171,7 +172,7 @@ Her story, 109 words, written but not on the page:
 I send the text of each stage when I want it. Only these have been given so far.
 
 - **Stage 1, Strixa.** Faces, voice buttons, story and tests are done. Open: her back painting and touch movement.
-- **Stage 2, the seven.** `gr03`, `gr17`, `gr29`, `ma13`, `ma16`, `pe16`, `pi16`. Before and after pictures are in `seven_and_rares/`. **I haven't answered whether the afters go on the page.** Use the `ma13` version without the water. `pe16`'s after is already on the page, so there's nothing to swap for that one.
+- **Stage 2, the seven.** `gr03`, `gr17`, `gr29`, `ma13`, `ma16`, `pe16`, `pi16`. Before and after pictures are in `seven_and_rares/`. **I haven't answered whether the afters go on the page.** Use the `ma13` version without the water. Corrected December 28: none of the seven afters is on the page, `pe16` included. For `ma16`, `pe16` and `pi16` the page shows the before. For `gr03`, `gr17`, `gr29` and `ma13` the page shows a third, older painting.
 - **Stage 5, structural pass.** Rules, data and symbols are done in the trial. The rest is in section 12.
 - **Stage 7.** The deck styles Hard Power and The Merger are parked for it.
 
@@ -186,13 +187,15 @@ I send the text of each stage when I want it. Only these have been given so far.
 **The 37 cards** (four are also in the seven). Each needs movement, sounds, and a checked page:
 
 - Bubble: bu03 bu12 bu13 bu14 bu17 bu30
-- Granite: gr12 gr13 gr14 gr30
-- Marble: ma03 ma12 ma14 ma17 ma30
+- Granite: gr03 gr12 gr13 gr14 gr17 gr29 gr30
+- Marble: ma03 ma12 ma13 ma14 ma17 ma30
 - Peach: pe03 pe12 pe13 pe14 pe17 pe29
 - Pillow: pi03 pi12 pi13 pi14 pi17 pi28
 - Steel: st03 st12 st13 st14 st17 st30
 
 **Cut-outs that are wrong and need redoing:** pi12 ma30 st03 ma03 pe13 gr29 st14 gr03 gr17 ma13. Still to check: pe29 and pi17.
+
+**Found December 28, in the asset audit:** the masks for all 37 cards above don't fit the paintings on the page. They were cut for other paintings. See the flags in `ASSET_AUDIT/10_Masks.md`.
 
 ## 12. What to do next
 
