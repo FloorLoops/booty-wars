@@ -392,10 +392,14 @@ Made by script. Notes come from the first comment in each file. Paintings are li
 - `pe16.webp` (64 KB)
 - `pi16.webp` (50 KB)
 
-## Still to be added
+## The other five types, on the page
 
-- Bubble: 60 files, 17.5 MB
-- Granite: 60 files, 18.8 MB
-- Marble: 60 files, 14.9 MB
-- Pillow: 60 files, 16.6 MB
-- Steel: 60 files, 17.3 MB
+In `on_the_page/art/` (full size) and `on_the_page/art/s/` (small). 60 files each.
+
+- Bubble: `bu01` to `bu30`, 17.5 MB
+- Granite: `gr01` to `gr30`, 18.8 MB
+- Marble: `ma01` to `ma30`, 14.9 MB
+- Pillow: `pi01` to `pi30`, 16.6 MB
+- Steel: `st01` to `st30`, 17.3 MB
+
+The 19 new Leather, Scale and Fur cards have no painting yet.
