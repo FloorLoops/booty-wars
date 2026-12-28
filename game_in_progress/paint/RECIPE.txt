@@ -1,0 +1,10 @@
+THREE-PAINTER RECIPE (his direction, 2026-12-27 01:53: "a combo of models is needed"). Awaiting his OK for the whole deck.
+1. Scene: openai/gpt-image-2.6/sunburst/edit, old card as reference, quality max, reasoning high. 3:4 = 2448x3264, 5:4 = 3200x2560. ~$0.53-0.58. Best at camera, light, depth, gaze, hands, props, crowds.
+   Opening line: "Use the reference picture only for who this is and how it is painted: the same <who>, costume, colours and painting style. Paint a completely new picture with a new pose, a new camera angle and a new expression."
+2. Body: bytedance/seedream/v5.5/edit ON TOP of the scene. "Edit this painting. Keep <everything else> exactly as they are, in exactly the same places. Repaint only her hips, seat and thighs: a rounder, fuller, higher ... clean smooth contours, only one or two creases". $0.13. Lines up to 0.2 px.
+3. Face, hair, hoops, jewelry: google/nano-banana-3/edit ON TOP of the scene, 4K, thinking high. $0.15-0.21. Also good for a changed expression (Ashkara awake).
+4. Join: paint/splice.py (examples: combo_sx01.py, combo_nova.py, combo_new.py). Masks generous in plain background; cover the WHOLE old hood/hair when a head changes shape, or a ghost shows.
+Declined: Seedream and Nano Banana both refuse the peach slap; Seedream refused Ashkara twice. Do not resubmit unchanged; use the other painters for those.
+Finished masters: raw/combo/{sx01,bu16,pi16,pe15,bu04,gr28,st29}.png (not on the live page yet).
+Cost: ~$0.88 a painting x 173 left = ~$155 one pass, ~$200 with redos. Spent on fal so far ~ $13.
+Submit with _save_result_to_file:true (the echo is huge).

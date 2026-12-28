@@ -1,0 +1,13 @@
+// how far, how quick and how long each piece really moves: node test/calib.js [id...]
+global.window={BW:{UI:{clamp:(v,a,b)=>Math.max(a,Math.min(b,v)),h(){},calm:()=>false}},matchMedia:()=>({matches:false})}; global.BW=window.BW; global.addEventListener=()=>{};
+require('/home/claude/booty/site/game/paintings.js'); require('/home/claude/booty/site/game/zones.js'); require('/home/claude/booty/site/ui/bounce.js');
+const B=BW.Bounce,{piece,ease,rattle,strike,INSIDE,N,step}=B._;
+function build(id){ const F=B.parts(id); const tall=BW.TALL||0.8; const m={id,F,tall,z:F.z.map(z=>piece(z,F)),t:0,end:0,kicks:[],rip:[],fx:[],grab:null,beat:0,dance:null,left:0}; return m; }
+function run(id,what){ const m=build(id),n=m.F.soft[m.F.soft.length>1&&m.F.z[1].R>m.F.z[0].R?1:0],z=m.z[n]; const s=what==='slap'?{dx:.75,dy:-.65}:undefined; let peak=0,t90=0,cross=[],last=0; const tr=[];
+  if(what==='pull'){ m.grab={n,x:.2,y:.2,dx:0,dy:0,tx:z.k.reach*.8,ty:z.k.reach*.6,in:0}; } else strike(z,.1,-.1,1,s);
+  const T=what==='pull'?1.2:z.k.life; let worst=0; for(let i=0;i<60*T;i++){ step(m,1/60); let mx=0; if(z.k.rigid) mx=Math.hypot(z.v.x,z.v.y); else for(const k of INSIDE){ mx=Math.max(mx,Math.hypot(z.x[k],z.y[k])); worst=Math.min(worst,(z.x[k+1]-z.x[k])/(3.24/28)); } peak=Math.max(peak,mx); tr.push(z.my); if(mx>peak*.1) t90=i/60; const sg=Math.sign(z.my); if(sg&&last&&sg!==last) cross.push(i/60); if(sg) last=sg; if(!isFinite(mx)) return {bad:1}; }
+  const f=cross.length>1?(cross.length-1)/2/(cross[cross.length-1]-cross[0]):0; return {peak,f,t90,worst}; }
+const ids=process.argv.slice(2).length?process.argv.slice(2):Object.keys(BW.FLESH); const by={}; let bad=[];
+for(const id of ids){ const F=B.parts(id),z=F.z[F.soft[0]]; const a=run(id,'tap'),b=run(id,'slap'),c=run(id,'pull'); if(a.bad||b.bad||c.bad){bad.push(id);continue;} (by[z.name]=by[z.name]||[]).push([id,F.tone,z.R,a,b,c]); if(process.argv.length>2) console.log(id,z.name,'tone',F.tone,'R',z.R,'tap',a.peak.toFixed(2),'hz',a.f.toFixed(1),'dies',a.t90.toFixed(2),'| slap',b.peak.toFixed(2),b.t90.toFixed(2),'fold',b.worst.toFixed(2),'| pull',c.peak.toFixed(2),'fold',c.worst.toFixed(2)); }
+if(process.argv.length===2) for(const k in by){ const L=by[k],av=f=>(L.reduce((t,x)=>t+f(x),0)/L.length); console.log(k.padEnd(8),String(L.length).padStart(3),'tap',av(x=>x[3].peak).toFixed(2),'hz',av(x=>x[3].f).toFixed(1),'dies',av(x=>x[3].t90).toFixed(2),'| slap',av(x=>x[4].peak).toFixed(2),'dies',av(x=>x[4].t90).toFixed(2),'fold',Math.min(...L.map(x=>x[4].worst)).toFixed(2),'| pull',av(x=>x[5].peak).toFixed(2),'fold',Math.min(...L.map(x=>x[5].worst)).toFixed(2)); }
+console.log('blew up:',bad.length,bad.join(' '));

@@ -1,0 +1,13 @@
+// node test/flesh.js [ids]   physics checks without a page
+const fs=require('fs'),R='/home/claude/booty/site/'; global.window={BW:{UI:{clamp:(x,a,b)=>Math.max(a,Math.min(b,x))}}}; global.BW=window.BW; for(const f of ['game/cards.js','game/paintings.js','game/zones.js','game/bodies.js']) (0,eval)(fs.readFileSync(R+f,'utf8')); BW.Flesh=require(R+'ui/flesh.js'); if(!BW.Flesh.make) BW.Flesh=globalThis.BW.Flesh; const L=BW.Flesh, full=(id)=>{const c=BW.BY[id]||BW.BY[id.slice(0,-1)];return BW.RARITY[c.r].full};
+const parts=(id)=>{const S=BW.FLESH[id];return{tone:S.f[0],bare:S.f[1],spice:S.f[2],big:S.big,firm:S.firm,perk:S.perk,wet:S.wet,dance:S.dance,cold:S.cold,z:S.z.map(a=>({q:a[0],mat:L.MATS[a[1]]||L.MATS.cloth,name:a[1],x:a[2],y:a[3],R:a[4],own:a[5]}))}};
+const mk=(id)=>L.make(BW.BODY[id],parts(id),full(id)?4/3:0.8,(BW.OWN||{})[id]);
+module.exports={L,BW,parts,mk,full};
+if(require.main===module){ const ids=process.argv.slice(2).length?process.argv.slice(2):Object.keys(BW.BODY); let bad=0; const KN=['cheek','thigh','drape','kit','bosom'];
+ for(const id of ids){ let t0=process.hrtime.bigint(); const B=mk(id); const build=Number(process.hrtime.bigint()-t0)/1e6; const rows=[];
+  B.P.forEach((p)=>{ if(!p.n){rows.push(`${p.i} ${KN[p.q]} EMPTY`);bad++;return} L.calm(B); B.ev.length=0; const shares=L.hit(B,p.x,p.y,{kind:'slap',f:1,dx:0.7,dy:-0.7}); let peak=0,peakAt=0,others={},last=0,cross=[],prev=0,far=0,t=0,cost=0n; const T=3;
+    for(let n=0;n<T*60;n++){ const a=process.hrtime.bigint(); L.run(B,1/60); cost+=process.hrtime.bigint()-a; t+=1/60; const m=Math.hypot(p.mx,p.my); if(m>peak){peak=m;peakAt=t} for(let a=p.from;a<p.to;a++){const u=Math.hypot(B.ux[a],B.uy[a])/p.R;if(u>far)far=u; if(!(u<5)){bad++;console.log('BLEW UP',id,p.i);n=1e9;break}} if(prev&&Math.sign(p.my)!==Math.sign(prev)&&Math.abs(p.my)>1e-4)cross.push(t); prev=p.my; if(m>0.02)last=t; B.P.forEach(o=>{if(o!==p&&o.n)others[o.i]=Math.max(others[o.i]||0,Math.hypot(o.mx,o.my))}) }
+    const per=cross.length>2?2*(cross[Math.min(6,cross.length-1)]-cross[0])/(Math.min(6,cross.length-1)):0; const ev=B.ev.map(e=>e.k+(e.v?e.v.toFixed(2):'')).join(',');
+    rows.push(`${p.i} ${KN[p.q].padEnd(6)} ${p.name.padEnd(7)} n${String(p.n).padStart(4)} R${p.R.toFixed(3)} want ${p.K.hz.toFixed(2)}Hz got ${per?(1/per).toFixed(2):'  - '} | mean ${peak.toFixed(3)}R farthest ${far.toFixed(2)}R | seen ${last.toFixed(2)}s | others ${Object.entries(others).filter(e=>e[1]>0.002).map(([k,v])=>k+':'+v.toFixed(3)).join(' ')||'still'} ${ev?'| '+ev:''} | ${(Number(cost)/1e6/T).toFixed(0)}ms/s`)});
+  console.log(`== ${id} points ${B.A} step ${(1/B.dt).toFixed(0)}/s build ${build.toFixed(0)}ms`); console.log(rows.join('\n')); }
+ console.log(bad?'PROBLEMS '+bad:'no problems'); }

@@ -1,0 +1,8 @@
+Outlines to redraw before the new jiggle goes live (paint/zones.txt, then trace.py, fit.py, zones_js.py):
+st16  repainted Dec 27: GPT Image 2.6 above the belt, Nano Banana 3 below (paint/join_st16.py). Now bare thighs, bodysuit, side plates.
+sx01b new mirrored back.
+Paintings now live at twice the size: masters in raw/hi, made by paint/sharpen_all.py. Outlines are fractions, so they still fit.
+
+2026-12-27 01:54  He said: stop with slaps and jiggles again, the whole deck probably needs repainting.
+PARKED: site/ui/bounce.js + sound.js (new crust and fresh materials for bu15, pe15), site/game/zones.js (st16, sx01b, bu15, pe15 refitted), site/game/paintings.js (st16 ivory). None of it is live.
+Open when it resumes: test/touch.py phone fails "a flick slaps" and "a flick that starts beside it still lands" (desk passes). Every outline must be redrawn for repainted cards.

@@ -1,0 +1,1114 @@
+{
+"deck-bu15-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows five finished cards side by side. Use only the FIRST card from the left, for who this is and how it is painted: the same moon, colours and painting style. Paint one completely new picture, a single scene with a new camera and a new moment.\n\nThe moment a comet smacks the moon. A colossal full moon with its back turned to us, unmistakably two great round cratered cheeks with a deep valley between them and a sash of silver cloud across the top. A blazing blue-white comet has just struck the left cheek. The crust has given way in crisp, crunchy, concentric rings, like a boot through fresh snow; the cheek is squashed in at the strike and bulges out all around it, the other cheek is swinging away, and slabs, crumbs and glittering dust burst out in a crown. Camera: from the deck of a small fishing boat flung up the face of a huge wave, strongly tilted, the moon looming over us and filling two thirds of the picture. The whole sea has jumped. On its rock a small embarrassed lighthouse has turned its lamp away. In the boat three fishermen in oilskins cling to the mast, and the oldest politely raises his hat.\n\nSilver, pearl and midnight violet palette. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pi15-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows five finished cards side by side. Use only the SECOND card from the left, for who this is and how it is painted: the same sleeping god, colours and painting style. Paint one completely new picture, a single scene with a new camera and a new moment.\n\nThe goddess of dawn has come to wake him with a pillow. A mountain-sized handsome bearded god is asleep on his front along the horizon, a colossal silk sheet made of the night sky, stitched with golden constellations, clinging to the two enormous round hills of his seat. A giant rosy-gold arm reaches down out of the sunrise and has just walloped him across the seat with a colossal white pillow. The pillow is folded around one cheek at the instant of impact, soft deep rolling waves travel through the sheet from one hill to the other, constellations are knocked loose like sparks, and a blizzard of feathers bursts over the mountains. He goes on smiling in his sleep. Camera: from the valley floor right at the foot of the two hills, very low and wide, so they tower over us. Along the bottom a whole village has been bounced into the air: people in nightshirts and nightcaps, still in their beds, a goat, a trumpet and its attendant.\n\nIndigo, starlight gold and lilac palette with rose dawn breaking on one side. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-st15-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows five finished cards side by side. Use only the THIRD card from the left, for who this is and how it is painted: the same iron god, costume, colours and painting style. Paint one completely new picture, a single scene with a new camera and a new moment.\n\nThe moment the great hammer comes down. A colossal muscular god of living iron with a glowing beard and hair of fire, seen from behind, broad iron back, chainmail loincloth, two gleaming, round, anvil-hard iron cheeks. A forge hammer the size of a cathedral, swung on chains by a whole crew, has just struck his right cheek to flatten a white-hot sword against it. The cheek rings like a bell: its polished edge is doubled by vibration, visible rings of sound ripple out through the smoke, and a huge fan of white and orange sparks sprays toward the viewer. He has not moved. He is reading a very small book held up in one hand and is turning the page. Camera: from the floor of the forge right behind him, extremely low, looking steeply up and tilted, so his seat fills the middle of the picture and his head is far away at the top. Tiny smiths are blown off their feet by the note, hands clamped over their ears, hammers and helmets flying.\n\nVolcanic orange, black iron and ember palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma15-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows five finished cards side by side. Use only the FOURTH card from the left, for who this is and how it is painted: the same marble statue, colours and painting style. Paint one completely new picture, a single scene with a new camera and a new moment.\n\nA besieging army has fired its biggest catapult at the Colossus, and the Colossus has won. A mountain-high classical marble statue of a muscular man, seen from behind in the tradition of ancient sculpture, a stone cloak over one shoulder and a carved cloth slung low around his hips. An enormous boulder has just hit one smooth round marble cheek and exploded into fragments against it. The marble is perfect, without a scratch, only a ring of white dust and a flash of light at the point of impact, and shock rings in the air. Camera: from the cobbles of the pilgrim town at his heels, extremely low, looking almost straight up between market awnings, tilted, so his legs rise like towers and his seat fills the upper middle of the picture against the dawn. Chunks of boulder rain toward the viewer. The pilgrims on their viewing benches have calmly opened umbrellas. One of them holds up a tiny polite scorecard with a gold star on it.\n\nDawn gold, marble white and mist blue palette. Hand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr15-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows five finished cards side by side. Use only the FIFTH card from the left, for who this is and how it is painted: the same mountain god, colours and painting style. Paint one completely new picture, a single scene with a new camera and a new moment.\n\nThe moment the mountain sits down. A living mountain god seen from behind and from far below is lowering himself onto the plain: two colossal round granite cheeks, mossy and streaked with little waterfalls, pine trees along the top, fill the sky and are landing right now. The stone squashes outward where it meets the ground, a slow heavy ripple runs up through the rock and shakes whole forests off the slopes, and a shockwave rolls across the plain toward us, lifting the grassland like a shaken carpet, boulders bouncing on it like peas. High above, small with distance, antler-like crags and a sleepy stone face look back over a shoulder with an air of relief. Camera: from the grass right underneath, extremely low, tilted, the two cheeks coming down over us and filling two thirds of the picture, in thundery light. In the foreground a little caravan of settlers has just planted its flag. The wagons are in mid air. One woman is still calmly holding a surveyor's string.\n\nGranite, amber light and thunder blue palette. Hand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pe16-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep the goddess's pose, costume, sunburst crown, hair, skirt, shoes, the sunrise, valley, orchard, peaches, fence, the staring farm folk and the fainted rooster exactly as they are, in exactly the same places. Make only these changes.\n\n1. She has noticed the rooster. Her eyes look down over her shoulder toward it, eyebrows lifted a little, lips just parted: mildly concerned, but still perfectly regal, chin high.\n2. A slightly redder, sun-warmed blush on both cheeks of her seat, like the blush on a ripe peach, a touch stronger on the right one.\n3. Beside the fainted rooster stands a small brown hen, fanning him with one spread wing and giving the goddess a very hard stare.\n\nSame hand-painted dark-fantasy comic style: believable anatomy and light, confident black ink outlines, visible gouache brushwork, not a cartoon and not a photo. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-sx01b-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Image 1 is the front of a two-sided card. Image 2 is an old painting of its back. Paint a new back for the card: the same goddess, in the same place, at the same moment, now seen from directly behind. It must look like the same artist painted both sides on the same day: take the painting style, warm gold and purple palette, lighting, skin tone, jewelry, costume and finish from image 1. Take only the pose from image 2: standing astride on the cracked clock rim, leaning well forward from the hips, head turned back over one shoulder.\n\nFace: glowing white eyes, one eyebrow raised, and a devilishly wide, sultry smile with slightly sharp teeth, looking straight at the viewer as if to say: see what you like? The same purple and gold flecks by her eyes, the same crown of eyes seen from behind and to one side, the same wide gold hoop earrings no bigger than in image 1, with two small gold rings on the ear.\nWings: two great golden owl wings grow out of her bare upper back, one from each shoulder blade, either side of the spine. Each begins as a strong muscular joint where skin turns to soft down and then to feathers. The spine, shoulder blades and small of the back are clearly visible between them, and the wings never touch or cover her arms.\nFour arms, all clearly attached at the shoulders: upper left holds the tall spiked sceptre, upper right holds the white quill with its glowing drop, lower right holds the glass orb with the small world inside, lower left is held out palm up with the burning horned skull floating above it. The skull faces away from us, so we see the back of the skull.\nJewelry exactly as in image 1: choker, gold armbands with purple gems, stacked bracelets with star chains, purple gems on fine gold chains down the backs of both legs.\nHips: the gold leaf skirt is open at the back over a gold filigree belt and high-cut gold briefs, with sheer shimmering tights. A perky, very full, round, beautifully shaped seat with a high-gloss shine, the centre of the picture.\nFeet exactly as in image 1: bare golden owl talons with one slim high heel each, jeweled gold ankle cuffs.\n\nHand-painted 2D dark-fantasy comic illustration, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Smooth full legs. She is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-sx01b-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "no",
+"p": "Edit this painting. Keep the face, hair, crown, wings, back, all four arms, sceptre, quill, orb, skull, clock rim, feet, sky and lighting exactly as they are, in exactly the same places.\n\nRepaint only her hips, seat and thighs: a perkier, fuller, rounder, higher seat, plump and beautifully shaped, in the same gold filigree belt and gold briefs with sheer shimmering tights, the same gold chains and purple gems, the same high-gloss shine. A short fringe of golden leaves hangs from the back of the briefs in the middle and covers the gap at the top of the legs. Full thighs with smooth clean contours.\n\nSame hand-painted dark-fantasy comic style with confident black ink outlines and visible gouache brushwork. She is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"why": "content_policy_violation"
+},
+"deck-sx01b-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "no",
+"p": "Edit this painting. Keep the pose, body, crown, hair, wings, arms, jewelry, sky and lighting exactly as they are, in exactly the same places.\n\nRepaint only her face and ear: eyes glowing solid white with no iris and no pupil, one eyebrow raised high, smooth flawless forehead with no cracks and no stray lines, full dark lips in a wide, sultry, wicked smile with slightly sharp teeth, subtle purple and gold flecked makeup at the corner of the eye, a wide polished gold hoop earring and two small gold rings hugging the edge of the ear.\n\nSame hand-painted dark-fantasy comic style with confident black ink outlines and visible gouache brushwork. She is an adult. No lettering, signature or border.",
+"sz": "3:4",
+"why": "content_policy_violation"
+},
+"deck-pe16-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "no",
+"p": "Edit this painting. Keep the face, hair, crown, back, arms, skirt, belt, shoes, hen, rooster, farm folk, orchard, sunrise and lighting exactly as they are, in exactly the same places.\n\nRepaint only her hips, seat and thighs: a rounder, fuller, higher seat with the same rosy, sun-warmed blush on both cheeks, in the same high-cut gold costume over sheer shimmering tights, full thighs with smooth clean contours and soft golden highlights.\n\nSame hand-painted dark-fantasy comic style with confident black ink outlines and visible gouache brushwork. She is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"why": "content_policy_violation"
+},
+"deck-ma16-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "no",
+"p": "Edit this painting. Keep the face, hair, back, arms, shoes, the shocked old god, the onlookers, the cloud city and the lighting exactly as they are, in exactly the same places.\n\nRepaint only her hips, seat and legs: a rounder, fuller, perfectly shaped seat in the same white and gold high-cut bodysuit over sheer shimmering tights, weight on one leg with the hip popped to the side, full thighs with smooth clean contours.\n\nSame hand-painted dark-fantasy comic style with confident black ink outlines and visible gouache brushwork. She is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"why": "content_policy_violation"
+},
+"deck-pi15-b-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep the style, palette, the goddess of dawn, the sleeping bearded god's smiling head, the sunrise, the mountains and all the flying beds, villagers, goat and trumpet along the bottom.\n\nChange the middle of the picture. The god lies on his front and his seat is the main subject: two enormous, perfectly round, clearly separate hills side by side with a deep valley between them, rising high above the mountains and filling the whole middle of the picture, seen from the foot of the bed. The star-stitched night-sky sheet clings to them like silk, smooth and tight over the top of each hill, gathered in folds only in the valley between. The goddess has swung her colossal white pillow lower: it is folded around the left hill at the exact instant of impact, feathers bursting out, and soft round ripples run across the sheet from the pillow to the other hill, shaking golden constellations loose like sparks.\n\nHand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-sx01b-fix-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep the pose, crown, hair, wings, back, all four arms, sceptre, quill, orb, skull, jewelry, skirt, clock rim, talons, sky, palette and lighting exactly as they are, in exactly the same places. Make only these changes.\n\n1. Her eyes glow solid white, with no iris and no pupil, like small lamps. Her forehead is smooth and flawless, with no cracks and no stray lines.\n2. A fringe of golden leaves hangs down from the middle of the back of the belt and briefs, over the gap at the top of her legs, matching the leaves of the skirt.\n3. Her seat is a little fuller, rounder and perkier, with the same high-gloss shine, chains and gems.\n\nSame hand-painted 2D dark-fantasy comic style: confident black ink outlines, visible gouache brushwork. She is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pi12-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FIRST from the left, for who this is and how it is painted: the same grand duchess, gown, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nA rescue party crosses the cushions. Camera: low, among the rescuers, looking up a towering mountain range made entirely of velvet and silk cushions in a candlelit throne room. Along the top, as the highest ridge, a stunning grand duchess in her thirties with piled black hair and a small crown lies on her front with her back to us, chin on one hand, turning the page of a novel with the other and paying no attention whatever. Her skin-tight button-tufted violet velvet gown has a very low back and a high slit, and her huge, round, plump seat is the summit. On the slopes below, five men roped together with ice axes and lanterns are hauling out an ambassador by his boots. Another ambassador's hand sticks out of the cushions, waving a small white handkerchief. A third man has reached the foot of the summit and has taken off his hat.\n\nViolet, gold and candle palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pi14-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SECOND from the left, for what this creature is and how it is painted: the same monstrous sofa, colours and painting style. Paint one completely new picture, a single scene, with a new pose and camera.\n\nThe sofa has got out. Camera: from the carpet right behind it, very low, as it gallops away from us down a long dark mansion corridor. A monstrous button-tufted oxblood leather Chesterfield runs like a bull on four carved lion legs, brass studs flashing, and its two gigantic, round, deeply buttoned seat cushions bounce toward us, one up and one down, squashing and springing, a few brass buttons popping off with the strain. The carpet rucks up in waves under its claws, portraits fall, candles stream sideways. Ahead of it a butler flees with a silver tray and a full tea service on which not one cup has spilled. He is looking back over his shoulder with professional disappointment.\n\nOxblood, brass and firelight palette. Hand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pi28-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the THIRD from the left, for who this is and how it is painted: the same yeti man, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nHe shakes the snow off. Camera: close behind him, low, on a mountain ridge at dusk. A handsome towering yeti man covered in thick, long, silky white fur, broad shoulders, narrow waist, thick thighs, shakes himself like a wet dog from head to tail, and we see him at the top of the shake: fur whipping out in a great spiral, his big, round, fluffy seat swinging to one side in the middle of the picture, with the soft echo of the last swing still hanging in the air beside it, clods of snow and icicles flying at us. His head is thrown back, eyes shut in bliss. In the foreground four portrait painters in mufflers cling to their easels in the blast. Every canvas is one white smear. One of them is nodding: he has finally captured it.\n\nSnow white, lilac and glacier blue palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-st12-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FOURTH from the left, for who this is and how it is painted: the same general, armour, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nShe has never retreated. She has departed. Camera: right behind a black warhorse at full gallop, very low, mud and broken lances flying at us. A stunning woman general of forty with long platinum hair streaming in the wind stands up in the stirrups and leans forward along the horse's neck, so her two magnificent round polished black-steel rear plates rise out of the saddle in the centre of the picture, the red sunset and the whole battlefield reflected in them. Skin-tight black and silver plate armour, thigh-high steel boots, long red cape snapping out to one side. She looks ahead. We see only the edge of a cold smile. On both sides the army that has just surrendered to her kneels in the mud and leans out of the ranks to go on watching for as long as possible.\n\nBlack steel, silver and red palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-st14-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FIFTH from the left, for what this creature is and how it is painted: the same fortress-beast, colours and painting style. Paint one completely new picture, a single scene, with a new pose and camera.\n\nIt has sat down in the pass. Camera: from among the besiegers on the road, low, looking up. A walking fortress-beast made of hundreds of interlocked iron shields has backed into a narrow mountain pass and plugged it completely: two enormous, round, curved walls of shields, like a giant armoured seat, fill the gorge from cliff to cliff. A battering ram the length of a ship has just hit the left one at full speed and is folding up like a concertina, splinters everywhere, while a wave of ringing shields runs outward from the blow, each one flashing as it tips. The far cheek has not noticed. Lightning behind. In the foreground the enemy commander has sat down on a drum and is sketching it with great care, while his captain holds an umbrella over the drawing.\n\nIron, red and thunder palette. Hand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-st30-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SIXTH from the left, for who this is and how it is painted: the same knight, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nThe round table asked him to stop. Then they asked him not to. Camera: from up by the iron chandelier, high behind him, looking steeply down on a great round oak table. A handsome knight in his thirties in a gleaming helmet and breastplate and skin-tight blue leather trousers has dropped into a deep dancing squat in the very middle, hands on his knees, his big, round, muscular seat bouncing toward us with curved motion lines on both sides, blue sparks and rings of force spreading out through the wood like ripples in a pond. The table is cracking in circles. Every goblet, chicken leg and candlestick on it is hanging in mid air at exactly the same height. All round the edge twelve armoured knights hold on to the table, half of them roaring, one weeping with joy, and the old king is beating time with his sceptre.\n\nPolished steel, royal blue and torch gold palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma12-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FIRST from the left, for who this is and how it is painted: the same king, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nHe only meant to stretch his legs. Camera: from the seat of the throne itself, low, looking out over two deep round hollows worn into its velvet cushion, which match him exactly. Just in front of us, back to us, a handsome bearded king in his forties, broad shoulders, narrow waist, short ermine cape, tilted crown, has put one heel up on a marble balustrade and bends over that leg to touch his toe, the way a runner does, so his big, round, muscular seat in tight white court breeches fills the middle of the picture. His face is red with effort and quiet pride. Beyond him the court has been waiting for a year: courtiers with long beards lean on their halberds, moss grows on the herald, and a bird has built its nest in an upturned hat. One clerk turns over the hourglass again.\n\nErmine white, crimson and gold palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma14-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SECOND from the left, for who this is and how it is painted: the same winged marble statue, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nVictory leaves through the roof. Camera: from the floor of a ruined temple, looking straight up as she takes off over our heads. A winged living marble statue of a grown woman, laurel in her carved hair, bursts up through the broken vault into the sunrise, huge stone wings at full stretch, one arm raised, face turned to the sky. The wind of her take-off presses her carved marble drapery flat against a magnificent, round marble seat, which is directly above us and catches the first sunlight, gold glinting in the cracks. Stone feathers, roof tiles and white dust rain down past the columns. Round the bottom edge a ring of old scholars lie on their backs on the mosaic floor with their notebooks open, applauding. One has brought a pillow.\n\nWhite marble, gold and sunrise palette. Hand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma30-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the THIRD from the left, for who this is and how it is painted: the same ancient queen, gown, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nThere is a curse on anyone who stares. The queue goes round the pyramid. Camera: from the front of that queue, low, over the heads of the last few people to look, who are now frogs, still wearing their hats. In a torchlit tomb an ancient queen in a tall gold headdress, a grown woman with golden-brown skin, stands with her back to us in a skin-tight gown of wrapped white linen that follows a very round, full seat, one loose end trailing down the steps. She is adjusting an earring in a tall mirror of polished bronze, and in the mirror we see her face: imperious, dark-lined eyes looking straight at us, faintly amused, counting. On both sides the queue winds away into the dark, men and women of every age with sandwiches and folding stools, all perfectly happy to risk it.\n\nSandstone, turquoise and lapis gold palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr12-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FOURTH from the left, for who this is and how it is painted: the same jarl, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nThe jarl brings the ship in by himself. Camera: from the prow of a longship, looking down along two thick ropes to the man hauling it up the beach. A huge, handsome jarl of forty-five with a braided blond beard, ropes over his shoulders, bare muscular arms, fur cloak dragged to one side, leans so far forward into the pull that he is almost on all fours, boots dug deep in the shingle, his big, round, boulder-hard seat in very tight brown hide trousers straining toward us in the centre of the picture. He roars with effort, looking up the beach at his hall. The entire crew is still sitting comfortably in the ship behind us, oars shipped, leaning over both rails to follow his progress. At the front the poet is writing as fast as he can on a scroll that runs off the prow and all the way down the beach.\n\nFjord blue, fur brown and gold palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr14-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FIFTH from the left, for who these two are and how it is painted: the same ogress bride and groom, costumes, colours and painting style. Paint one completely new picture, a single scene, with new poses, camera and expressions.\n\nThey leave the wedding by avalanche. Camera: right behind them, low on the snow, racing downhill. A stunning green-skinned ogress bride in her thirties with small neat tusks and dark red curls, in a skin-tight backless stone-beaded white gown with a high slit, and a brawny groom in a flat cap, short jacket and tight jeans ride the chapel door like a sledge down the front of a colossal avalanche, crouched side by side with their backs to us, two big round seats bumping together at the exact moment they hit a rock and leave the ground. Snow, boulders and pine trees explode around them, her long veil streams back over the camera, and she has just tossed the bouquet over her shoulder straight at us. Both are laughing. A five-tier wedding cake is rolling after them and gaining. Far off, on the next mountain, the tiny guests wave handkerchiefs.\n\nIvory, denim and mountain grey palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr30-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SIXTH from the left, for who this is and how it is painted: the same werewolf, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nThere is a full moon tonight. He brought his own. Camera: low among the villagers, looking up at a ring of standing stones in front of an enormous full moon. A handsome muscular werewolf man in his thirties, wolf head, shaggy grey fur, thick thighs, torn denim shorts, does a handstand dance against the tallest stone, upside down, palms on the flat rock, knees bent and wide, so his big round furry seat is at the top of the picture right in front of the moon, bouncing, with curved motion lines on both sides and his bushy tail spinning like a propeller. His upside-down face grins at us from between his arms, tongue out, ears flapping. The stones all round are humming and shedding dust. The mob has thrown away its pitchforks. Everyone waves a torch slowly from side to side, and an old lady in the front row whistles with two fingers.\n\nMoonlight silver, midnight blue and granite palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pe17-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FIRST from the left, for who this is and how it is painted: the same contessa, gown, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nShe leaves the ball the quick way. A stunning contessa in her thirties with chestnut hair coming loose slides side-saddle down a long curving marble banister toward us, seen from the foot of the stairs, low and close, so her round seat in clinging midnight-blue velvet comes down the rail first and is the nearest thing in the picture, gown slit to the hip and flying up behind, one lace-topped silk stocking, shoes hooked on one finger, arms out for balance. Her head is thrown back and she is laughing with her eyes shut. Down the staircase behind her the entire orchestra is running to keep up, still playing, sheet music everywhere.\n\nMidnight blue, silver and peach palette, moonlight. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-bu17-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SECOND from the left, for who this is and how it is painted: the same woman, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nAn admiral comes back from her swim. Camera: from a rowing boat right underneath a harbour ladder, looking steeply up. A stunning woman of forty with a dark red ponytail and an admiral's bicorne hat climbs the ladder out of the sea, dripping wet, loose shirt knotted at the waist, tiny striped booty shorts over shimmering navy tights, one knee high on the next rung, so her very full, round seat fills the middle of the picture, streaming with water that sparkles in the sunset. She is not looking at us. She shades her eyes with one hand and studies the town ahead as if deciding whether to take it. Around and below us the bowsprits of an entire fleet are jammed together, trying to dock in the same space, and rows of sailors stand at attention holding out towels.\n\nSunset coral, navy and cream palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pi17-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the THIRD from the left, for who this is and how it is painted: the same priestess, gown, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nEvening song in a fantasy temple of cushions. Camera: from the front row of the choir directly behind her, low, over the shoulders of the singers. A stunning high priestess in her thirties in a white silk headscarf kneels on a great tasselled cushion before a bank of hundreds of candles, sitting back on her heels, in a clinging violet silk evening gown with a low open back, the silk pulled smooth and tight over a very wide, round, plump seat that settles deep into the cushion. Her face is turned up in profile, eyes closed, singing. In the foreground, dark against the candlelight, the choir holds one long note, every mouth open, every eye wide, every song book upside down.\n\nViolet, candle gold and stained-glass palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-st17-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FOURTH from the left, for who this is and how it is painted: the same moustached lord-marshal, uniform, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nThe sitting for the regimental portrait. Camera: close behind the painter, tilted, looking up past his shoulder and palette. On a platform the lord-marshal, a handsome moustached man of fifty in a parade jacket and medals, stands with his back to us, one boot up on a cannon, chest out, chin high, gazing nobly at a distant window, in skin-tight white parade breeches with two gleaming polished steel domes strapped over a big, firm, round seat that fills the middle of the picture. The reflection of the whole studio curves across both domes. The painter measures them with his thumb and one eye shut. On the easel his enormous canvas already shows a magnificent close view of exactly that, and he has nailed a second canvas on below because it did not fit. Three officers of a rival regiment stand by with an open purse, wiping their eyes.\n\nCrimson, white and polished steel palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma17-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FIFTH from the left, for who this is and how it is painted: the same living marble statue, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nMidnight in the museum. Camera: eye level, directly behind a low wooden viewing bench. A living white marble statue of a beautiful grown woman, in carved stone robes that slip off one shoulder and cling to her hips, gold-filled cracks glinting in the stone, has come down from her pedestal and is sitting on the bench with her back to us. Her magnificent round marble seat overhangs the bench, which is bending. She leans her head on the shoulder of the night watchman beside her, a kindly man of fifty who has taken off his hat, gone very red, and is sharing his sandwich. Together, by the light of one candle, they are looking at a very large painting of a knight seen from behind. In the shadows her empty pedestal waits.\n\nCandle amber, ivory and deep shadow palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr17-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "no",
+"p": "The reference sheet shows six finished cards in a row. Use only the SIXTH from the left, for who this is and how it is painted: the same giant woman, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nThe last overhang. Camera: from a climber's rope on a vertical ice wall, looking straight up past the frosty boots of the climber above. Where the summit should be, a stunning giant athletic woman in her thirties with a long blonde braid and strong shoulders is sitting on the peak as if it were a stool, back to us, in a cropped fur top and tiny fur hot pants with a cheeky high cut. Her enormous, round, perfectly shaped seat wraps over the summit and overhangs it on every side, and fills the upper half of the picture against a rose-gold dawn. She is looking away at the sunrise, humming, holding a steaming mug the size of a barrel. Two tiny climbers have stopped just under the overhang. One has very politely planted their little plain flag in the snow beside her. The other is checking the map.\n\nSunrise rose, gold and fur brown palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"why": "content_policy_violation"
+},
+"deck-pe29-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FIRST from the left, for who this is and how it is painted: the same duchess, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nThe duchess goes after the last peach. Camera: from the grass directly under a peach tree, looking up. A glamorous duchess in her thirties with loose auburn waves, freckles and a small crooked crown lies along a branch on her front and reaches far out over us for one perfect peach, tongue in the corner of her mouth, eyes only on the fruit. White blouse tied under the ribs, short frayed peach-coloured shorts, long smooth legs hooked round the branch, a big round bubble-shaped seat right above us, dappled with sun, the branch bending under her like a bow about to be loosed. Around the edge of the picture six footmen in livery hold a tightly stretched blanket under completely the wrong place, looking up with great dedication, while peaches bounce off their wigs.\n\nApricot, gold and leaf green palette, late sun. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pe12-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SECOND from the left, for who this is and how it is painted: the same contessa, gown, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nOne of the ancestors is crooked. Camera: from the parquet floor right behind her, low and tilted. A stunning contessa in her thirties with piled dark chestnut hair and long white gloves stands on tiptoe on a wobbling gilded footstool and stretches both arms up to straighten a huge old family portrait, skin-tight peach satin gown ruched over a very round, full seat with a low laced back, the long train pouring down off the stool toward us. Her face is in sharp profile, one eyebrow up, judging whether it is level. Every portrait on the wall, floor to ceiling, shows an ancestor painted from behind. A footman kneels holding the stool steady with both hands and his eyes squeezed shut out of respect. A second footman holds up a spirit level and is not looking at the picture frame.\n\nPeach, candle gold and walnut palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pe14-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the THIRD from the left, for who these two are and how it is painted: the same marchioness and tailor, costumes, colours and painting style. Paint one completely new picture, a single scene, with new poses, camera and expressions.\n\nTwo noble houses seal a treaty with a hip bump instead of a handshake, caught at the exact instant of contact. Camera: from the table top, low, tilted. In the middle, backs to us, a stunning marchioness in her thirties with piled chestnut curls in a skin-tight backless rose satin gown, and a dapper tailor in skin-tight cream hose swing together and meet hip to hip with tremendous force: two very round seats squashed together at the point of contact, ripples of satin, a visible ring of shock in the air, the big red wax seal between them bursting into drops. Both are looking straight ahead with complete dignity. The long treaty, quills, inkpots and wigs blow outward toward us. A clerk with a ruler is being blown off his feet and is still checking that the join is straight.\n\nRose, gold and claret palette, palace balcony at sunset. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-bu12-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FOURTH from the left, for who this is and how it is painted: the same admiral, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nThe admiral boards. Camera: from the deck of the enemy ship, looking steeply up as she swings over our heads on a rope and away from us through cannon smoke. A commanding, stunning woman of forty with a dark red ponytail and bicorne hat, tailcoat flying wide open behind, skin-tight white breeches, tall boots, legs together and knees drawn up, so her very round bubble-shaped seat sails over us, the biggest thing in the picture. One hand on the rope, sabre out in the other, she looks ahead with a fierce grin that we see only in profile. A full broadside goes off behind her: a row of orange flashes and rolling smoke rings. Below, the whole enemy crew has stopped fighting and stands in a perfect line, saluting, all eyes slightly too low.\n\nNavy, white and cannon gold palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-bu14-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the FIFTH from the left, for who these two are and how it is painted: the same masked dancers, costumes, colours and painting style. Paint one completely new picture, a single scene, with new poses, camera and expressions.\n\nThe spin at the end of the longest waltz in the world. Camera: from the polished ballroom floor, low, side on. The two dancers lean away from each other as far as they can, like a spinning top, balanced only where their two round seats press together in the exact middle of the picture: on the left a stunning masked woman in her thirties in a swirling skin-tight backless pink gown slit to the hip, on the right a masked silver-haired fencing master in skin-tight white breeches, arms flung out, eyes shut, both smiling faintly, neither willing to turn round. Gown, ribbons and soap bubbles whirl round them in a great spiral and the parquet is worn into a perfect circle. The candles have burned down to stubs, the band plays on with very long grey beards tied out of the way of the strings.\n\nRose, white and gold palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-bu30-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "no",
+"p": "The reference sheet shows six finished cards in a row. Use only the SIXTH from the left, for who this is and how it is painted: the same court dancer, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nThe floor was insured. The ceiling below was not. Camera: from the royal dining room underneath the ballroom, looking up. The dancer has shaken so hard that she has come through: her very round hips in sparkling pink sequinned shorts and shimmering tights have burst down through the painted ceiling and stuck there like a chandelier, legs and gold heels kicking in the air on either side, still dancing, with curved motion lines round both cheeks and rings of cracks spreading across the whole ceiling. Plaster, gilt cherubs and dust shower down through the light. At the long table below, the king and his guests look straight up, soup spoons halfway to their mouths. One of them has begun, quietly, to clap in time.\n\nHot rose, gold and midnight palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"why": "content_policy_violation"
+},
+"deck-pe29-shorts-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep the composition, her face, hair, crown, blouse, arms, hand, legs, the big peach, the footmen, the blanket, the tree, the sky and the light exactly as they are, in exactly the same places. Change only her shorts, which are missing. She wears short, frayed denim shorts in deep coral, clearly darker and redder than her skin: waistband with belt loops, two back pockets, a centre seam, orange stitching and a frayed hem, stretched smooth and tight over a big round bubble-shaped seat, a cheeky high cut, dappled with sunlight.\n\nSame hand-painted 2D comic illustration, black ink outlines, gouache brushwork. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr17-b-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SIXTH from the left, for who this is and how it is painted: the same giant woman, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and expression.\n\nThe summit is taken. Camera: from the snow ridge just behind her, low, looking up past two tiny climbers in the foreground. A giant, stunning, athletic woman in her thirties with a long blonde braid and strong shoulders, in a cropped fur top and snug fur-trimmed suede shorts, sits on the very peak of the mountain with her back to us, leaning on one hand, holding a steaming mug the size of a barrel in the other, watching the sun come up and humming to herself. The peak is much too small for her. Her enormous, round, plump seat settles over it like a cushion over a footstool, and the snow is squeezed out all round in a thick soft white roll that slides away down both sides. One climber has very politely planted their little plain flag in the snow right beside her hip, and stands back to check that it is straight. The other is looking from the map to her and back to the map.\n\nSunrise rose, gold and fur brown palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-bu30-b-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SIXTH from the left, for who this is and how it is painted: the same court dancer, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nThe floor was insured. The ceiling below was not. The picture is a cutaway of a palace, like a doll's house with the front wall taken off, two floors, one above the other. Upstairs, filling the upper two thirds, a woman court dancer in her thirties with a high black ponytail, gold top, sparkling pink sequinned shorts over shimmering tights and gold heels finishes her dance with her back to us, one arm thrown up, hips swung hard to one side, very round hips still shaking, curved comic motion lines on both sides, looking proudly up at the chandelier. The parquet is breaking up around her heels in rings, like a stone dropped in a pond. Downstairs, in the lower third, the pieces of that floor are arriving in the royal dining room: parquet, plaster and gilt cherubs rain down on a long table, a cherub has landed in the soup, and the king and his guests sit perfectly still, spoons half way to their mouths, looking up. The queen has begun to clap in time.\n\nHot rose, gold and midnight palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma14-b-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows six finished cards in a row. Use only the SECOND from the left, for who this is and how it is painted: the same winged marble statue, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nVictory, departing. Camera: from the top step of a ruined temple, close behind her, low. A winged living marble statue of a grown woman, laurel in her carved hair, runs off the edge of the steps and takes to the air, seen from behind: one marble foot still pushing off the last stair, the other leg trailing back toward us, huge stone wings sweeping down on both sides, arms spread, face to the sunrise. The rush of air presses her thin carved marble drapery flat against a magnificent, very round marble seat right in the centre of the picture, first sunlight on the curve, gold in the cracks. Below her is a sea of golden cloud. Stone feathers and white dust whirl back past us. In the foreground on both sides a row of old scholars sits on folding stools that they have brought specially, with opera glasses and open notebooks, every stool on this side of her. One of them wipes away a tear.\n\nWhite marble, gold and sunrise palette. Hand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pe17-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her face, hair, bare back, arms, shoes, stocking, foot, the marble staircase, the orchestra, the moon and the lighting exactly as they are, in exactly the same places. Repaint only her hips, seat and upper thigh in the midnight-blue velvet gown: a rounder, fuller, higher bubble-shaped seat, the velvet stretched smooth and tight over both round halves with soft moonlight along the curve, a soft full thigh with a clean smooth contour, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-bu17-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "no",
+"p": "Edit this painting. Keep her hat, hair, face, shirt, arms, boots, the ladder, the harbour, the ships, the sailors, the sea and the lighting exactly as they are, in exactly the same places. Repaint only her hips, seat, thighs and calves in the tiny striped shorts and wet shimmering navy tights: a rounder, higher, fuller bubble-shaped seat, soft full thighs, slim calves, clean smooth contours, water beading and glinting on the tights in the sunset, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"why": "content_policy_violation"
+},
+"deck-pi17-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her face, headscarf, back, arms, the cushions, the candles, the windows, the choir and the lighting exactly as they are, in exactly the same places. Repaint only her hips, seat and thigh in the violet silk gown: a wider, rounder, plumper seat that settles deep into the cushion, the silk stretched smooth and glossy over both round halves, soft full thigh with a clean contour, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-pe12-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her face, hair, gloves, back, the train of the gown, the shoes, the portraits, the footmen, the stool and the lighting exactly as they are, in exactly the same places. Repaint only her hips, seat and thighs in the ruched peach satin gown: a rounder, higher, fuller bubble-shaped seat, the satin stretched smooth and tight over both round halves with candlelight along the curve, soft full thighs with clean contours, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-pe14-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep both heads, both backs, all arms, the crowd, the treaty, the wax seal, the inkpots, the sunset and the lighting exactly as they are, in exactly the same places. Repaint only the two seats and thighs where they collide: hers in rose satin and his in tight cream hose, both rounder, fuller and higher, squashed softly together where they touch, the cloth stretched smooth with one or two creases, clean contours. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-bu12-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "no",
+"p": "Edit this painting. Keep her head, hat, hair, coat, arms, sabre, rope, boots, the smoke, the cannon fire, the saluting crew and the lighting exactly as they are, in exactly the same places. Repaint only her hips, seat and thighs in the tight white breeches: a perfectly round, high, springy bubble-shaped seat, smooth cloth with a fine centre seam and a waistband, soft warm light on the curve, soft full thighs with clean contours, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"why": "content_policy_violation"
+},
+"deck-bu14-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep both faces, masks, hair, arms, the gown's skirt, the ribbons, the bubbles, the ballroom, the band and the lighting exactly as they are, in exactly the same places. Repaint only the two seats and thighs where they press together: hers in the skin-tight pink gown and his in tight white breeches, both rounder, fuller and higher, squashed softly against each other, the cloth stretched smooth with one or two creases, soft full thighs with clean contours. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-ma12-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep his head, crown, cape, arms, shoes, the balustrade, the courtiers, the red cushion with its two hollows, the hat with the nest and the lighting exactly as they are, in exactly the same places. Repaint only his hips, seat and thighs in the tight white court breeches: a big, round, firm, muscular seat, two clearly rounded halves, strong full thighs with clean smooth contours, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-pi13-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards in a row. Use only the FIRST from the left, for what this creature is and how it is painted: the same sleeping cloud giant, colours and painting style. Paint one completely new picture, a single scene, with a new camera and moment.\n\nThe forecast is for sitting, heavy at times. Camera: from the cobbles of a village square, looking straight up between the roofs. A sleepy giant made entirely of cloud is lowering himself on to the village like a hen on to eggs. Two vast, soft, round, lilac and white lobes fill the sky from roof to roof and have just begun to settle: the church tower has already gone up to its clock into the left one, chimneys are poking dents in the right one, and smoke curls out round the edges. Far up behind them, tiny with distance, a drowsy face looks over one shoulder. In the square villagers in nightcaps tiptoe about with a finger to their lips, holding umbrellas, and four of them are carrying out the largest cushion in the village to put on the town hall.\n\nLilac, white and dusk blue palette. Hand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-st03-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards in a row. Use only the SECOND from the left, for who this is and how it is painted: the same lord-marshal, armour, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nThe secret weapon. Camera: from the saddle of an enemy knight in the middle of a cavalry charge, looking over his horse's ears. Alone on a low hill in front of the charge stands a handsome moustached lord-marshal in magnificent polished plate, back to us, hands on his knees, bending slightly forward with great dignity. The sun has just come up behind us, and his two huge, round, mirror-bright domed rear plates have caught it: two blazing white-gold suns that throw a fan of dazzling beams across the whole field. Horses rear and shield their eyes, knights drop their lances and throw up their arms, long shadows stretch toward us. A squire crouches beside him giving the left dome a last wipe with a cloth, and a second squire looks through a brass instrument and signals: a little higher.\n\nMirror steel, gold and red palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-st13-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards in a row. Use only the THIRD from the left, for who this is and how it is painted: the same woman smith, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nIt tolls twice. Left, then right. Camera: from the floor of a high bell tower, looking up. A stunning woman smith in her thirties with a red bandana, toned arms and a leather halter top swings across the tower on the bell rope, body stretched out, tall boots crossed round the rope, and strikes the great hanging bell with her hip. Her short skirt is forged from bronze and moulded over her seat like two gleaming round bells, and the left one is ringing: bright rings of sound spread from it through the dusty light, and the whole tower shakes. She is grinning at the bell, not at us. The pigeons along the beam all wear tiny knitted earmuffs. Through the open arches we see the town far below, where everyone is setting a watch by her.\n\nBronze, gold and midnight blue palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork, smooth full legs. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma03-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards in a row. Use only the FOURTH from the left, for who this is and how it is painted: the same living marble statue, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nShe left the plinth in spring. Camera: inside a grand museum, low, right behind her, looking out through the open front doors. A living marble statue of a grown woman with carved piled hair and gold-filled cracks walks out into the sunshine in mid stride, one hand holding up her clinging carved drapery, large, perfectly round marble seat swaying, blossom blowing in past her along the floor. She does not look back. Everything else does. On both sides of the hall every other statue has turned its head on its neck to watch her go, two marble discus throwers have dropped the discus, the portraits are leaning out of their frames, and behind her walks the entire public with coats over their arms. At the ticket desk the cashier quietly turns off the lamp.\n\nIvory, gold and spring green palette. Hand-painted 2D dark-fantasy comic illustration: believable form and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma13-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards in a row. Use only the FIRST from the left, for who this is and how it is painted: the same winged gargoyle man, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nIt holds up the cathedral. Camera: from another tower, high up, looking slightly down, with a dizzy drop to the wet street below. A handsome winged gargoyle man carved from grey stone has his shoulder and both hands against the leaning wall of a gothic cathedral and one foot braced on a pillar behind him, great bat wings spread for balance, broad back, narrow waist, big, round, smooth stone seat pushed out over the drop in the middle of the picture, rain running off it in two neat streams like a pair of gutters. Teeth clenched, eyes shut, he is counting under his breath. A single pigeon is about to land on the roof. Everything depends on the pigeon. At a warm window beside his head a bishop pours himself a cup of tea and has not noticed.\n\nWeathered stone, gold and storm blue palette, night. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr03-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards in a row. Use only the SECOND from the left, for who this is and how it is painted: the same giant woman, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nIt was in her way. She backed into it. Camera: from the valley village, low, looking up. A stunning blonde-braided woman as tall as a castle, in her thirties, strong shoulders, cropped hide top, hide shorts and a stone belt, is walking backwards toward us with an entire fallen forest of pine trunks in her arms, the way one carries a sofa, leaning round the side to try to see where she is going. She has just reversed into a mountain. Her very round hip has knocked its whole top half clean off its bottom half: the peak is sliding sideways, its snow cap has hopped into the air like a hat, boulders jump, and a ring of dust runs outward from the point of contact. In the foreground, on a tree stump, one tiny villager is guiding her back with a small flag in each hand. He has just given the signal to stop.\n\nGranite, amber and storm palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr13-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards in a row. Use only the THIRD from the left, for who this is and how it is painted: the same ram-horned highlander, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nKilt first, horns second. Camera: right behind him, low, in the mud in front of a castle gate. A handsome highlander in his thirties with great curling ram's horns has charged the gate head down, and his horns have gone clean through the oak and stuck. He is pushing. Boots dug in, bare muscular back, thick thighs, big, round, muscular seat in short tight dark shorts straight toward us, his tartan kilt still flying up over his back from the run, splinters hanging in the air. The gate is bending. On the wall above, two defenders have stopped pouring the oil and are leafing through a very thick handbook together. A third looks down over the edge, thoughtfully.\n\nTartan red, dust and granite palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr29-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards in a row. Use only the FOURTH from the left, for who this is and how it is painted: the same minotaur man, costume, colours and painting style. Paint one completely new picture, a single scene, with a new pose, camera and moment.\n\nNobody has found the way out. Nobody has asked for it. Camera: from the floor of a torchlit stone maze, looking up. A handsome minotaur man in his thirties, bull's head with a gold nose ring and long lashes, is doing pull-ups on an arch of the labyrinth with his back to us: broad muscular human back, narrow waist, thick thighs, ankles crossed, short tight leather battle kilt, big, round, muscular seat, tufted tail swinging, brass bangles flashing. Along both walls sits the party of heroes that came to slay him, shields propped against the stones, sharing bread and cheese. They are counting. A woman warrior keeps the score in chalk strokes on the wall and there are already a great many. Their ball of string has rolled away and a small goat is eating it.\n\nLabyrinth stone, torch amber and deep brown palette. Hand-painted 2D dark-fantasy comic illustration: believable anatomy and light, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pe03-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "",
+"sz": {
+"width": 3200,
+"height": 2560
+},
+"cost": 0.56,
+"url": "link-removed"
+},
+"deck-pi03-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "",
+"sz": {
+"width": 3200,
+"height": 2560
+},
+"cost": 0.56,
+"url": "link-removed"
+},
+"deck-pe13-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "",
+"sz": {
+"width": 3200,
+"height": 2560
+},
+"cost": 0.56,
+"url": "link-removed"
+},
+"deck-bu03-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "",
+"sz": {
+"width": 3200,
+"height": 2560
+},
+"cost": 0.56,
+"url": "link-removed"
+},
+"deck-bu13-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "",
+"sz": {
+"width": 3200,
+"height": 2560
+},
+"cost": 0.56,
+"url": "link-removed"
+},
+"deck-st30-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep his helmet, face, armour, gloves, boots, the table with its cracks and blue sparks, the floating goblets, candles and chicken legs, the king, the knights and the lighting exactly as they are, in exactly the same places. Repaint only his hips, seat and thighs in the skin-tight blue leather trousers: a bigger, rounder, firmer, muscular bubble-shaped seat, two clearly rounded halves, glossy leather with torchlight along the curves, thick strong thighs, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-pi12-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her head, hair, crown, back, arms, book, lower legs, shoes, the cushions, the climbers, the candles and the lighting exactly as they are, in exactly the same places. Repaint only her hips, seat and thigh in the button-tufted violet velvet gown: a bigger, rounder, plumper seat rising like the top of a hill, two clearly rounded halves, plush velvet with a few small gold buttons, soft full thigh with a clean smooth contour. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-pe03-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her face, hair, arms, armour, back, the flying skirt, the legs, the cart, the peaches, the hills, the crowd and the lighting exactly as they are, in exactly the same places. Repaint only her hips and seat in the clinging gold and peach satin gown: a rounder, higher, fuller bubble-shaped seat, two clearly rounded halves, the satin stretched smooth with warm light along the curve, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-pi03-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her face, headscarf, back, arms, watering can, the violet, the gate, the battering ram, the flying men, the long train and the lighting exactly as they are, in exactly the same places. Repaint only her hips and seat in the white silk gown: a wider, rounder, softer, fuller seat, two clearly rounded halves, the silk stretched smooth and glossy with a few soft ripples running outward, soft full thigh in the slit. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-gr13-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep his horns, hair, back, arms, kilt, boots, the gate, the wall, the three men above, the mud and the lighting exactly as they are, in exactly the same places. Repaint only his seat and thighs in the short tight dark shorts: a bigger, rounder, firmer, muscular bubble-shaped seat, two clearly rounded halves, thick strong thighs with clean smooth contours, splashes of mud, only one or two creases. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-pi28-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep the yeti's head, hair, arms, back, lower legs, the flying snow, the swirl of fur, the painters, the easels, the mountains and the lighting exactly as they are, in exactly the same places. Repaint only his seat and thighs: a bigger, rounder, fluffier seat, two clearly rounded halves covered in thick long silky white fur combed by the wind, thick strong furry thighs. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-bu30-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her face, hair, arms, gold top, back, shoes, the chandelier, the audience, the breaking floor, everything falling, the king and queen and the lighting exactly as they are, in exactly the same places. Repaint only her hips, seat, thighs and calves in the pink sequinned shorts and shimmering tights: a rounder, higher, fuller bubble-shaped seat, two clearly rounded halves, sequins sparkling, soft full thighs and slimmer calves with clean smooth contours. Same hand-painted gouache and black ink comic style. No lettering.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"deck-ma13-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "no",
+"p": "Edit this painting. Remove only the extra stone hand on the cathedral wall at the lower right, below the gargoyle's elbow and to the right of his seat, and paint plain weathered stone blocks in its place. Keep his two real hands above it, his body, his wings, the bishop, the pigeon, the rain and everything else exactly as they are.",
+"sz": "5:4",
+"why": "content_policy_violation"
+},
+"deck-gr29-kilt-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep the minotaur's head, horns, back, arms, legs, boots, the arch, the torches, all the people, the goat, the chalk marks and the light exactly as they are, in exactly the same places. Change only his kilt. It is now a full short battle kilt of overlapping brown leather strips with bronze studs, hanging from the belt and covering his whole seat down to the top of the thighs, fitted close so the big round shape shows through the leather, with his tail coming out through a slit above it.\n\nSame hand-painted 2D comic illustration, black ink outlines, gouache brushwork. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma13-cloth-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep the gargoyle's head, back, arms, legs, wings, the cathedral, the bishop, the pigeon, the rain, the town and the light exactly as they are, in exactly the same places. Make two changes only. One: he now wears a carved stone loincloth, part of the same grey stone, a broad belt and a short pleated cloth that wraps close round his whole seat and ends at the top of the thighs, so the big round shape still shows; the rain runs off its lower edge in two neat streams. Two: remove the extra stone hand on the wall below his elbow and paint plain weathered stone blocks there.\n\nSame hand-painted 2D comic illustration, black ink outlines, gouache brushwork. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr03-shorts-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her face, braid, top, arms, the pine trunks, stone belt, legs, boots, the broken mountain, the villagers, the man with the flags and the light exactly as they are, in exactly the same places. Change only her shorts. They are now proper short hide shorts of brown leather that cover her whole seat down to the top of the thighs, stretched smooth and tight over the big round shape, laced up the side with cord, with a thin fur trim at the hem.\n\nSame hand-painted 2D comic illustration, black ink outlines, gouache brushwork. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr17-shorts-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Keep her face, braid, fur top, arms, the barrel mug, the snow, both climbers, the flag, the mountains, the sunrise and the light exactly as they are, in exactly the same places. Change only her shorts. They are now proper short brown suede shorts that cover her whole seat down to where she sits in the snow and down to the top of the thighs, stretched smooth and tight over the enormous round shape, with one seam, side lacing and a thin fur trim at waist and hem.\n\nSame hand-painted 2D comic illustration, black ink outlines, gouache brushwork. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma13-dry-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Paint out the two thin streams of falling water below the stone gargoyle's skirt, so that the cathedral arches, the carved stone and the glowing window behind them are complete and unbroken there. The stone skirt and its underside stay dry carved stone. Everything else stays exactly as it is, in exactly the same place, with the same brushwork and light.",
+"sz": "5:4",
+"url": "link-removed",
+"cost": 0.150220182
+},
+"deck-pe16-face-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Make two changes and nothing else.\n\n1. Her face: she has never seen a chicken before. Her eyebrows are lifted and drawn slightly together, her eyes are wide open and looking down at the hen on the fence at the lower right, her lips are gently closed in a small, puzzled, polite pout. She looks innocent and sincerely confused, and still every inch a queen, chin level.\n\n2. Her costume: the gold costume now has full gold sequin shorts, smooth and fitted, covering her whole seat from the waist to the tops of her thighs, with a scalloped gold hem and the same gold sunburst buckle at the back of the waist. The long sheer gold skirt still flows from the waist exactly as it does now.\n\nKeep her pose, body shape, hair, crown, earrings, back, arms, legs, shoes, the farmers, the hen, the rooster, the fruit, the landscape, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places.",
+"sz": "3:4",
+"url": "link-removed",
+"cost": 0.161660001
+},
+"deck-ma16-silk-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Make one change and nothing else.\n\nHer white costume becomes a proper one-piece with full white silk shorts: smooth, fitted, softly shining white silk that covers her whole seat from the waist to the tops of her thighs, with a fine gold piping along the hem and one gold seam running straight down the middle of the back.\n\nKeep her pose, body shape, face, hair, back, arms, legs, gold shoes, the philosophers and scholars, the clouds, the golden geometry in the sky, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places.",
+"sz": "3:4",
+"url": "link-removed",
+"cost": 0.161854158
+},
+"deck-pi16-velvet-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit this painting. Make one change and nothing else.\n\nHer midnight-blue bodysuit becomes a proper one-piece with full midnight-blue velvet shorts scattered with tiny silver stars: smooth, fitted velvet that covers her whole seat from the waist to the tops of her thighs, with a thin silver hem. The sheer star-dusted veil still lies over it exactly as it does now.\n\nKeep her pose, body shape, face, hair, back, arms, legs, the crescent moon, the sleeping little moons, the telescope, the astronomers, the sky, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places.",
+"sz": "3:4",
+"url": "link-removed",
+"cost": 0.162404709
+},
+"sx01c-a-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The first picture is the front of a two-sided trading card: a four-armed owl goddess. The second picture is a close look at her face. Paint the back of the same card: the same woman in the same moment, with the camera walked all the way round behind her. It must match the front so closely that the two pictures read as one scene seen from two sides: the same face, skin, freckles, purple and gold glitter, the same long purple and copper hair, the same crown of eyes, the same gold jewelry with dark violet gems, the same broken clock rim under her feet, the same planets and violet and orange nebula, the same warm light, the same ink line and brushwork.\n\nHer pose is the same, seen from behind: feet planted wide apart on the rim, legs long and strong. She leans forward from the hips, so her round, full, athletic bottom is pushed toward us and is the biggest and brightest thing in the picture, right in the middle. Low camera close behind her, just below hip height, the whole figure in view from crown to claws. She knows we are there: her head is turned to look back at us over her shoulder, her whole face clearly visible and the same as on the front, glowing white eyes, one eyebrow raised, a devilishly wide, knowing smile with slightly sharp teeth.\n\nHer costume from behind: the gold pleated satin halter top ties at the nape of her neck and has one thin band across her back, with a jewelled chain hanging down her spine. A gold chain belt with a round violet gem at the small of her back. Below it, fitted high-waisted shorts of the same smooth liquid-gold satin as her top, skin tight and glossy, covering her whole bottom down to the tops of her thighs, with a few soft folds and bright reflections. The shorts are plain cloth: no armour, no scales, no feathers on them. The same fringe of long golden feathers hangs from the belt at both hips and down the outside of both legs. The same glittering stockings with jewelled chains down the backs of both legs. The same translucent starry gold gauze train billows out to both sides. The same golden owl-claw heels.\n\nTwo huge golden-brown owl wings grow out of her back at the shoulder blades, clearly rooted there, and sweep up and out to both sides. Four arms, two on each side. On the right side of the picture the upper hand holds up the golden quill pen with a drop of light at its tip, and the lower hand carries the crystal ball with the brass clockwork brain inside. On the left side of the picture the upper hand grips the dark spiked sceptre with the glowing orange core, and above the open lower hand floats the horned, burning skull lantern. Her long hair blows out to the left side of the picture, off her back.\n\nHand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"sx01c-b-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The first picture is the front of a two-sided trading card: a four-armed owl goddess. The second picture is a close look at her face. Paint the back of the same card: the same woman a moment later, with the camera walked round behind her. It must match the front so closely that nobody could doubt it is the same painting of the same woman: the same face, skin, freckles, purple and gold glitter, the same long purple and copper hair, the same crown of eyes, the same gold jewelry with dark violet gems, the same broken clock rim, planets and violet and orange nebula, the same warm light, the same ink line and brushwork.\n\nShe has turned to walk away along the broken clock rim and stopped, because she knows exactly where we are looking. One hip is popped high to the side, one knee bent, one golden claw set on a higher step of the rim, her lower back arched, leaning forward a little. Her round, full, athletic bottom is the biggest and brightest thing in the picture, right in the middle. Very low camera close behind her, tilted a little, looking up, so her wings tower over us; the whole figure in view from crown to claws. Her head is turned to look back down at us over her shoulder, her whole face clearly visible and the same as on the front, glowing white eyes, one eyebrow raised, a devilishly wide, knowing smile with slightly sharp teeth.\n\nHer costume from behind: the gold pleated satin halter top ties at the nape of her neck and has one thin band across her back, with a jewelled chain hanging down her spine. A gold chain belt with a round violet gem at the small of her back. Below it, fitted high-waisted shorts of the same smooth liquid-gold satin as her top, skin tight and glossy, covering her whole bottom down to the tops of her thighs, with a few soft folds and bright reflections. The shorts are plain cloth: no armour, no scales, no feathers on them. The same fringe of long golden feathers hangs from the belt at both hips and down the outside of both legs. The same glittering stockings with jewelled chains down the backs of both legs. The same translucent starry gold gauze train billows out behind. The same golden owl-claw heels.\n\nTwo huge golden-brown owl wings grow out of her back at the shoulder blades, clearly rooted there, and sweep up and out to both sides. Four arms, two on each side. On the right side of the picture the upper hand holds up the golden quill pen with a drop of light at its tip, and the lower hand carries the crystal ball with the brass clockwork brain inside. On the left side of the picture the upper hand grips the dark spiked sceptre with the glowing orange core, and above the open lower hand floats the horned, burning skull lantern. Her long hair blows out to the left side of the picture, off her back.\n\nHand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"sx01c-a-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "out",
+"p": "The first picture is the front of a two-sided trading card: a four-armed owl goddess. The second picture is a close look at her face. Paint the back of the same card: the same woman in the same moment, with the camera walked all the way round behind her. It must match the front so closely that the two pictures read as one scene seen from two sides: the same face, skin, freckles, purple and gold glitter, the same long purple and copper hair, the same crown of eyes, the same gold jewelry with dark violet gems, the same broken clock rim under her feet, the same planets and violet and orange nebula, the same warm light, the same ink line and brushwork.\n\nHer pose is the same, seen from behind: feet planted wide apart on the rim, legs long and strong. She leans forward from the hips, so her round, full, athletic bottom is pushed toward us and is the biggest and brightest thing in the picture, right in the middle. Low camera close behind her, just below hip height, the whole figure in view from crown to claws. She knows we are there: her head is turned to look back at us over her shoulder, her whole face clearly visible and the same as on the front, glowing white eyes, one eyebrow raised, a devilishly wide, knowing smile with slightly sharp teeth.\n\nHer costume from behind: the gold pleated satin halter top ties at the nape of her neck and has one thin band across her back, with a jewelled chain hanging down her spine. A gold chain belt with a round violet gem at the small of her back. Below it, fitted high-waisted shorts of the same smooth liquid-gold satin as her top, skin tight and glossy, covering her whole bottom down to the tops of her thighs, with a few soft folds and bright reflections. The shorts are plain cloth: no armour, no scales, no feathers on them. The same fringe of long golden feathers hangs from the belt at both hips and down the outside of both legs. The same glittering stockings with jewelled chains down the backs of both legs. The same translucent starry gold gauze train billows out to both sides. The same golden owl-claw heels.\n\nTwo huge golden-brown owl wings grow out of her back at the shoulder blades, clearly rooted there, and sweep up and out to both sides. Four arms, two on each side. On the right side of the picture the upper hand holds up the golden quill pen with a drop of light at its tip, and the lower hand carries the crystal ball with the brass clockwork brain inside. On the left side of the picture the upper hand grips the dark spiked sceptre with the glowing orange core, and above the open lower hand floats the horned, burning skull lantern. Her long hair blows out to the left side of the picture, off her back.\n\nHand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Everyone is an adult. No lettering, signature or border.",
+"sz": "3:4"
+},
+"sx01c-a-sd55": {
+"ep": "bytedance/seedream/v5.5/edit",
+"rq": "",
+"st": "ok",
+"p": "The first picture is the front of a two-sided trading card: a four-armed owl goddess. The second picture is a close look at her face. Paint the back of the same card: the same woman in the same moment, seen from directly behind. It must match the front so closely that the two pictures read as one scene seen from two sides: the same face, skin, freckles, the same long purple and copper hair, the same crown of eyes, the same gold jewelry with dark violet gems, the same broken clock rim under her feet, the same planets and nebula, the same warm light, the same ink line and brushwork.\n\nThe same pose from behind: feet planted wide apart on the rim, leaning forward from the hips, her round, full, athletic bottom toward us, the biggest and brightest thing in the picture, right in the middle. Low camera close behind her, the whole figure in view from crown to claws. Her head is turned to look back at us over her shoulder, her whole face visible: glowing white eyes, one eyebrow raised, a devilishly wide, knowing smile with slightly sharp teeth.\n\nHer costume from behind: the gold pleated satin halter top ties at the nape of her neck and has one thin band across her back. A gold chain belt with a round violet gem at the small of her back. Below it, fitted high-waisted shorts of the same smooth liquid-gold satin as her top, skin tight and glossy, covering her whole bottom down to the tops of her thighs. Plain cloth, no armour, no scales, no feathers on the shorts. A fringe of long golden feathers hangs from the belt at both hips and down the outside of both legs. Glittering stockings with jewelled chains down the backs of both legs. The translucent starry gold gauze train billows out to both sides. Golden owl-claw heels.\n\nTwo huge golden-brown owl wings grow out of her back at the shoulder blades and sweep up and out to both sides. Four arms, two on each side. On the right side of the picture the upper hand holds up the golden quill pen, the lower hand carries the crystal ball with the brass clockwork brain. On the left side the upper hand grips the dark spiked sceptre with the glowing orange core, and above the open lower hand floats the horned, burning skull lantern. Her long hair blows out to the left side of the picture, off her back.\n\nHand-painted 2D dark-fantasy comic illustration, black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 3264,
+"width": 2448
+},
+"url": "link-removed",
+"cost": 0.1305
+},
+"sx01d-1f-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit the first painting. The second painting is the front of the same card, the same woman; the third is a close look at her face on the front. Use them only so that her face and her costume match. Make two changes and nothing else.\n\nOne, her costume. Over her gold satin shorts she now also wears the back half of the golden armour piece that she wears on the front: a heavy belt of dark antique-gold chain and plates with a round violet gem in a sunburst setting at the small of her back, and hanging from it one sculpted centre panel of overlapping antique-gold metal feathers. The panel is a slim V: broad at the belt, narrowing smoothly as it runs down the middle of the shorts, and it ends in the same long golden feathers that hang between her thighs on the front. Two fine gold chains with small violet gems curve from the belt around the outside of each hip. This metal is darker and more detailed than the satin, with crisp highlights, so its shape stands out clearly. The smooth, glossy gold satin shorts stay on underneath, the same size, the same cut and covering exactly the same area as now.\n\nTwo, her face. Her head stays at the same angle, size and place, but the face is now unmistakably the same woman as on the front: the same long oval face, strong cheekbones, straight nose, full lips and pointed ear, the same freckles and purple and gold glitter on the cheeks, the same dark eyeliner and thick lashes, the same glowing white eyes, the same gold hoops hugging the top of the ear. One eyebrow is raised high and she wears a wide, wicked, knowing smile that shows her upper teeth, with slightly sharp canines.\n\nKeep her pose, body shape, hair, crown, wings, back, halter top, four arms, everything in her hands, the feather fringe at her hips, the jewelled chains on her legs, the golden owl claws, the starry gauze, the ruins, the planets, the nebula, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places. No lettering.",
+"sz": "3:4",
+"url": "link-removed",
+"cost": 0.218873913
+},
+"sx01d-2f-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit the first painting. The second painting is the front of the same card, the same woman; the third is a close look at her face on the front. Use them only so that her face and her costume match. Make two changes and nothing else.\n\nOne, her costume. Over her gold satin shorts she now also wears the back half of the golden armour piece that she wears on the front: a heavy belt of dark antique-gold chain and plates with a round violet gem in a sunburst setting at the small of her back, and hanging from it one sculpted centre panel of overlapping antique-gold metal feathers. The panel is a slim V: broad at the belt, narrowing smoothly as it runs down the middle of the shorts, and it ends in the same long golden feathers that hang between her thighs on the front. Two fine gold chains with small violet gems curve from the belt around the outside of each hip. This metal is darker and more detailed than the satin, with crisp highlights, so its shape stands out clearly. The smooth, glossy gold satin shorts stay on underneath, the same size, the same cut and covering exactly the same area as now.\n\nTwo, her face. Her head stays at the same angle, size and place, but the face is now unmistakably the same woman as on the front: the same long oval face, strong cheekbones, straight nose, full lips and pointed ear, the same freckles and purple and gold glitter on the cheeks, the same dark eyeliner and thick lashes, the same glowing white eyes, the same gold hoops hugging the top of the ear. One eyebrow is raised high and she wears a wide, wicked, knowing smile that shows her upper teeth, with slightly sharp canines.\n\nKeep her pose, body shape, hair, crown, wings, back, halter top, four arms, everything in her hands, the feather fringe at her hips, the jewelled chains on her legs, the golden owl claws, the starry gauze, the ruins, the planets, the nebula, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places. No lettering.",
+"sz": "3:4",
+"url": "link-removed",
+"cost": 0.193675425
+},
+"sx01e-1-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit the first painting. The second painting is the front of the same card, the same woman, only there so that her costume matches. Make one change and nothing else.\n\nHer gold satin shorts become the top of one seamless pair of high-waisted tights that run from her belt all the way down to her golden claws. The hem of the shorts is gone: there is no edge, line or band across the tops of her thighs any more. Over her hips and bottom the cloth is fully opaque, smooth, glossy liquid-gold satin, stretched tight, with a few fine tension folds and bright reflections. Down the thighs the solid gold gradually turns into the same fine glitter weave that her legs already have, so the two run into each other without a border.\n\nThe antique-gold armour belt with the violet gem and the narrow centre panel of metal feathers stay on top of the satin exactly as they are, crisp and darker than the satin, and are now the only edges you see there.\n\nKeep her pose, body shape, face, smile, hair, crown, wings, back, halter top, four arms, everything in her hands, the feather fringe at her hips, the jewelled chains on her legs, the golden owl claws, the starry gauze, the ruins, the planets, the nebula, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places. No lettering.",
+"sz": "3:4",
+"url": "link-removed",
+"cost": 0.168738858
+},
+"sx01e-2-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "ok",
+"p": "Edit the first painting. The second painting is the front of the same card, the same woman, only there so that her costume matches. Make one change and nothing else.\n\nHer gold satin shorts become the top of one seamless pair of high-waisted tights that run from her belt all the way down to her golden claws. The hem of the shorts is gone: there is no edge, line or band across the tops of her thighs any more. Over her hips and bottom the cloth is fully opaque, smooth, glossy liquid-gold satin, stretched tight, with a few fine tension folds and bright reflections. Down the thighs the solid gold gradually turns into the same fine glitter weave that her legs already have, so the two run into each other without a border.\n\nThe antique-gold armour belt with the violet gem and the narrow centre panel of metal feathers stay on top of the satin exactly as they are, crisp and darker than the satin, and are now the only edges you see there.\n\nKeep her pose, body shape, face, smile, hair, crown, wings, back, halter top, four arms, everything in her hands, the feather fringe at her hips, the jewelled chains on her legs, the golden owl claws, the starry gauze, the ruins, the planets, the nebula, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places. No lettering.",
+"sz": "3:4",
+"url": "link-removed",
+"cost": 0.198666474
+},
+"sx01f-1-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "no",
+"p": "Edit the first painting. The second painting is the front of the same card, the same woman, only there so that her costume matches. Make one change and nothing else.\n\nThe gold satin shorts are gone. In their place, small soft golden feathers grow outward from both edges of the centre panel and fan across her bottom like two little folded wings, overlapping like the breast feathers of an owl, lying flat and following the round curve. Together they make a neat pair of high-cut feather briefs: they cover both rounded halves of her bottom completely, from the belt down to the crease where her thighs begin, sit high at the sides of her hips, and end in a soft, feathery edge instead of a hem. This is real plumage, light, downy and soft, warm honey gold with paler tips and fine darker shafts. It is not metal, not scales and not armour plates.\n\nOn the sides of her hips and on her thighs she has the same fine, sheer, glittering weave that her legs already have, exactly as on the front.\n\nThe antique-gold belt with the violet gem, the narrow centre panel and the two fine gem chains over her hips stay exactly as they are. Keep her pose, body shape, face, smile, hair, crown, wings, back, halter top, four arms, everything in her hands, the long feather fringe at her hips, the jewelled chains on her legs, the golden owl claws, the starry gauze, the ruins, the planets, the nebula, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places. No lettering.",
+"sz": "3:4",
+"why": "content_policy_violation"
+},
+"sx01f-2-nb3": {
+"ep": "google/nano-banana-3/edit",
+"rq": "",
+"st": "no",
+"p": "Edit the first painting. The second painting is the front of the same card, the same woman, only there so that her costume matches. Make one change and nothing else.\n\nThe gold satin shorts are gone. In their place, small soft golden feathers grow outward from both edges of the centre panel and fan across her bottom like two little folded wings, overlapping like the breast feathers of an owl, lying flat and following the round curve. Together they make a neat pair of high-cut feather briefs: they cover both rounded halves of her bottom completely, from the belt down to the crease where her thighs begin, sit high at the sides of her hips, and end in a soft, feathery edge instead of a hem. This is real plumage, light, downy and soft, warm honey gold with paler tips and fine darker shafts. It is not metal, not scales and not armour plates.\n\nOn the sides of her hips and on her thighs she has the same fine, sheer, glittering weave that her legs already have, exactly as on the front.\n\nThe antique-gold belt with the violet gem, the narrow centre panel and the two fine gem chains over her hips stay exactly as they are. Keep her pose, body shape, face, smile, hair, crown, wings, back, halter top, four arms, everything in her hands, the long feather fringe at her hips, the jewelled chains on her legs, the golden owl claws, the starry gauze, the ruins, the planets, the nebula, the light and the inked, hand-painted comic style exactly as they are, in exactly the same places. No lettering.",
+"sz": "3:4",
+"why": "content_policy_violation"
+},
+"deck-pe06-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards side by side. Use only the FIRST card from the left, for what this creature is and how it is painted: the same orchard beast, colours and painting style. Paint one completely new picture, a single scene with a new camera and a new moment.\n\nThe Stonefruit Behemoth has an itch. A gentle orchard beast as big as a hill, shaped like a boar, is rubbing its colossal rear against the village church tower, eyes shut in bliss, one hind leg lifted off the ground. Its two enormous round haunches are covered in soft fuzz the colours of ripe peaches, with a deep cleft between them, and a whole peach orchard grows on top of them. The tower is bending, the bell is swinging wildly, and hundreds of ripe peaches are raining down. Camera: from the lane at the foot of the tower, looking steeply up, tilted, so the two huge fuzzy haunches fill most of the picture. Around the tower grown farmers run about with outstretched sheets and aprons catching the peaches, delighted, while the vicar leans out of the belfry in his nightcap and holds on to his bell rope.\n\nBurnt orange, apricot and olive palette under a stormy sunset. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-bu06-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards side by side. Use only the SECOND card from the left, for who this is and how it is painted: the same woman assassin, costume, colours and painting style. Paint one completely new picture, a single scene with a new pose, a new camera and a new expression.\n\nFenna, Assassin Royal, is leaving by the window. A beautiful athletic woman with a black bob, in skin-tight, glossy black and crimson leather from neck to boots, climbs down the outside of a palace tower on a silk rope at night. Camera: hanging in the air just below her, looking steeply up, so her round, high, perfect leather-clad bottom is the biggest thing in the picture, shining in the moonlight, one boot braced on a stone gargoyle's head, crossed daggers at the small of her back. She looks down at us over her shoulder with a finger to her lips and a wink. Above her the elderly duke she came for leans out of his bedroom window in a nightshirt, unharmed, politely holding out the dagger she forgot. On the wall walk far below, a dozen guards with lanterns look everywhere except up.\n\nBlack, crimson and moonlight blue palette with a huge pale moon. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pi06-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards side by side. Use only the THIRD card from the left, for who this is and how it is painted: the same colossal man, costume, colours and painting style. Paint one completely new picture, a single scene with a new pose, a new camera and a new expression.\n\nThe siege of the castle is over, because Dunstan has sat down in the gate. A colossal, handsome man in his thirties with a ginger beard, broad muscular back and narrow waist has plugged the entire castle gateway with his enormous round, muscular rear in skin-tight quilted lilac breeches, the seams straining. Camera: from the ground among the attackers outside, looking up, wide angle, so the two vast quilted curves fill the gateway and most of the picture like a cork in a bottle. A battering ram has just bounced off and is flying back over our heads together with its crew. Two siege ladders lean against him and a soldier halfway up has stopped to rethink. Dunstan looks back down over his shoulder, unbothered, holding a cup of tea the size of a barrel, his little finger raised. On the walls beside his shoulders the defenders have hung out their washing.\n\nLilac, stone grey and sunset gold palette. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-st06-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards side by side. Use only the FOURTH card from the left, for what this machine is and how it is painted: the same clockwork beast, colours and painting style. Paint one completely new picture, a single scene with a new camera and a new moment.\n\nLaunch day. A clockwork war beast as big as a cathedral walks out of its foundry, seen from behind. Its rear end is a masterpiece: two immense round riveted domes of polished dark steel side by side, working like the shoulders of a horse, one swinging up while the other swings down, with pistons, brass pipes and jets of steam between them. Camera: from between the rails right behind its heels, worm's-eye view, strongly tilted, the domes towering over us and mirroring the furnaces. Engineers hang on ropes and cradles all over the domes, giving them a last loving polish, and the grey-haired chief engineer at our side is dabbing his eyes with a handkerchief. Far ahead, small, you can just see that the front half of the beast is a plain wooden crate with a smile painted on it, pushed along by two tired apprentices.\n\nDark steel, furnace orange and soot palette, sparks in the air. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-ma06-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards side by side. Use only the FIRST card from the left, for who this is and how it is painted: the same vampire count, costume, colours and painting style. Paint one completely new picture, a single scene with a new pose, a new camera and a new expression.\n\nMoonrise, nine o'clock sharp. Count Alabast, a pale, handsome vampire of forty with slick black hair, stands on the ridge of his castle roof with his back to us and sweeps his great black cape aside with a flourish. In skin-tight, moon-white satin breeches his round, firm, perfect rear glows so brightly that it lights the whole valley, two pale halves with a soft shadow between them. Camera: from the roof tiles just below him, looking up, strongly tilted, the glowing breeches big and dead centre. He looks down over his shoulder at us with one eyebrow raised and complete solemnity. Behind him the real moon hides half its face behind a cloud, sulking. Wolves on the crags howl at the Count instead, and on the tower opposite three elderly astronomers have turned their telescope toward him and are taking careful notes.\n\nMoon white, black and wine red palette. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-gr06-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards side by side. Use only the SECOND card from the left, for what this creature is and how it is painted: the same mountain troll, colours and painting style. Paint one completely new picture, a single scene with a new camera and a new moment.\n\nThe twin summits. A troll as big as a mountain range is bending down to drink from a lake in the valley far below, so that its vast granite rear stands up among the clouds: two enormous, round, weathered rock domes side by side with a deep shadowed gorge between them, waterfalls running off the sides, pine woods on the slopes, snow on top. Camera: from the air, at the height of the two domes, close, as if from an eagle's back, with the valley dropping away dizzily below. A roped party of grown climbers has just reached the top of the left dome and is planting a little flag; their ice axe tickles. Far below, small and upside down between its own arms, the troll's kind, craggy face looks back up at them, lips pressed together, trying desperately not to laugh. Pebbles have started to bounce.\n\nCliff grey, waterfall white and pine green palette with cold morning light. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-pe30-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards side by side. Use only the THIRD card from the left, for who this is and how it is painted: the same dryad, colours and painting style. Paint one completely new picture, a single scene with a new pose, a new camera and a new expression.\n\nThe first warm day of spring. A dryad, a grown woman of living wood with smooth, polished bark-brown skin and long hair of pink blossom, bursts out of her split tree trunk and spins on the moss in a storm of petals. Her short dress of fresh green leaves flies up and clings to her, tight over hips as round and full as the two halves of a peach, which swing toward us, big in the middle of the picture. Camera: from the moss, very low and close, looking up, tilted, with ferns in the foreground. She laughs over her shoulder with her eyes closed and her arms thrown wide. Two tree surgeons have come to fell the tree. One has lowered his saw and holds his hat over his heart. The other is trying to climb back down his ladder without looking and has missed the rung.\n\nMoss green, bark brown and blossom pink palette, shafts of sunlight. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"deck-bu29-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "The reference sheet shows four finished cards side by side. Use only the FOURTH card from the left, for who this is and how it is painted: the same countess made of jelly, colours and painting style. Paint one completely new picture, a single scene with a new pose, a new camera and a new expression.\n\nDinner is served, too fast. Six footmen carrying an enormous silver platter have tripped on the edge of the carpet, and the Countess Aspic, an elegant woman made entirely of clear, glistening raspberry jelly, jelly gown and tall jelly hair all in one piece, is caught in the middle of the greatest wobble of her life. Her huge round bustle swings toward us, stretched and rippling, big in the middle of the picture, with the candles of the whole hall shining through it. Camera: at the height of the table, very close, wide angle, strongly tilted, silver and glasses sliding toward us. She stays perfectly gracious: she looks back over her shoulder and gives the guests a small royal wave. The dinner guests have all snatched up their wine and lean back as one; the oldest has quietly raised his spoon.\n\nTranslucent rose, raspberry and silver palette, warm candlelight. Hand-painted 2D dark-fantasy comic illustration: believable light and form, confident black ink outlines, visible gouache brushwork. Not a photo, not 3D, not a cartoon. Played completely straight. Everyone is an adult. No lettering, signature or border.",
+"sz": {
+"height": 2560,
+"width": 3200
+},
+"url": "link-removed",
+"cost": 0.56
+},
+"frame-m2-gpt26": {
+"ep": "openai/gpt-image-2.6/sunburst/edit",
+"rq": "",
+"st": "ok",
+"p": "Use the reference painting only for its style and its ornaments: the same inked, hand-painted antique gold, dark violet gems, spikes, feathers and staring eyes.\n\nPaint an empty, ornate picture frame for a trading card, seen exactly from the front, perfectly straight and symmetrical, filling the whole picture from edge to edge. The whole inside of the frame is one flat, plain, pure bright green area, colour #00FF00, with nothing in it. The corners outside the frame's rounded outer edge are the same flat green.\n\nThe frame is slim, so the opening is as large as possible: the two long sides are only about one twentieth of the width of the picture. They are slender rails of polished antique gold between two fine dark lines, engraved with tiny overlapping owl feathers. Each corner holds a compact ornament of short gold spikes around a round dark violet gem. In the middle of the top edge sits one small open owl eye with a glowing white iris in a sunburst setting, reaching only a little way into the opening. In the middle of the bottom edge sits a small round gold medallion with a smooth, empty, dark violet enamel centre. Crisp highlights from the upper left, deep brown shadows, confident black ink outlines, visible gouache brushwork.\n\nNo figure, no lettering, no numbers, no signature.",
+"sz": {
+"height": 2912,
+"width": 2080
+},
+"url": "link-removed",
+"cost": 0.56
+}
+}

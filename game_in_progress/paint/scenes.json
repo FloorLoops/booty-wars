@@ -1,0 +1,892 @@
+{
+ "pe02": {
+  "k": "softA",
+  "i": 0,
+  "text": "Apricot, rust and olive palette, banner-lined orchard road at golden hour. A stunning freckled woman knight in her early thirties with a long auburn braid, fitted breastplate pinched at the waist, skin-tight dark green quilted riding trousers, seen from behind from head to mid-thigh, hand on hip, wry look over her shoulder. The royal herald kneeling nearby has tapped his own foot with the ceremonial sword by mistake."
+ },
+ "pe03": {
+  "k": "softA",
+  "i": 1,
+  "text": "Apricot, gold and olive palette, palace steps at a harvest festival. A stunning freckled auburn-haired duchess in her thirties, clinging gold and peach satin gown with a low open back and a high slit, small armoured pauldrons, coronet, seen from behind and close, climbing the steps with a smile over her shoulder. Four grown footmen carrying her long train have all walked into one another."
+ },
+ "pe04": {
+  "k": "redo2",
+  "i": 0,
+  "text": "Apricot and olive palette, moonlit orchard. A stout old wombat-like orchard beast, entirely an animal on four short legs, grizzled whiskers, small goat horns and a leaf-tipped tail, its very round fuzzy two-lobed rump exactly the colour of a ripe peach, sitting in a heap of stolen peaches with its back to us and looking round with its mouth full. A farmer with a lantern cannot tell which ones are the peaches."
+ },
+ "pe05": {
+  "k": "softA",
+  "i": 3,
+  "text": "Rust, amber and forest green palette, forest clearing at dusk. A handsome satyr man in his thirties, curling horns, muscular human back, narrow waist, shaggy russet goat legs, big round furry seat with a short leafy tail, playing pipes toward the trees, seen from behind and close, sly look back. In the foreground an entire village has brought picnic blankets and folding stools."
+ },
+ "pe06": {
+  "k": "redo2",
+  "i": 0,
+  "text": "Burnt orange and olive palette, stormy sunset. A gentle colossal four-legged orchard beast, like a boar as big as a hill, standing with its back to us and looking back patiently. Its two enormous rounded fuzzy haunches are the colour of peaches and a whole orchard grows on top of them. Tiny farmers on ladders pick fruit, and a small fence with a gate runs round its heels."
+ },
+ "pe07": {
+  "k": "softA",
+  "i": 5,
+  "text": "Warm brown and apricot palette, candlelit workshop full of boots. A shoemaker in his thirties with a short dark beard, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, rolled sleeves, snug brown work trousers, leather apron tied at the back, bent over his bench, seen from behind, glaring over his shoulder at a hopeful customer who holds out a pie dish and a spoon."
+ },
+ "pe09": {
+  "k": "redo2",
+  "i": 1,
+  "text": "Dusk blue, brick red and amber palette, tavern doorway. A confident woman duellist of thirty-five with loose dark hair, wide feathered hat, short red coat, dark blue trousers and tall boots, sword at her side, walking out into the evening, seen from behind, curvy figure with round hips. On both sides every drinker in the tavern has leaned over to watch her go and the long table is tipping up."
+ },
+ "pe10": {
+  "k": "softA",
+  "i": 7,
+  "text": "Cream, claret and gold palette, fitting room with tall mirrors. A dapper man tailor with a waxed moustache, tape measure, brocade waistcoat and skin-tight cream court hose, seen from behind, small waist and two very round seat muscles, measuring himself with grave satisfaction while a king in a long nightshirt waits on a stool, ignored."
+ },
+ "pe11": {
+  "k": "softA",
+  "i": 8,
+  "text": "Rose, gold and candle-brown palette, long gallery. A stunning marchioness in her thirties with piled chestnut curls, skin-tight rose satin gown with a low open back and a high slit over a lace stocking, seen from behind, dipping in a deep curtsey with a sly look back. The ambassador seated beside her has dropped his monocle into his soup."
+ },
+ "pe13": {
+  "k": "softA",
+  "i": 9,
+  "text": "Rust, leather brown and dusk orange palette, dusty orchard road. A burly bearded shoemaker in a plumed cavalier hat and leathers, seen from behind riding a giant peach-fuzz boar away from us, both showing big round behinds, the boar trotting in four gleaming buckled boots. A roadside boot seller watches his business ride away."
+ },
+ "pe18": {
+  "k": "softA",
+  "i": 10,
+  "text": "Amber and brown palette, tavern by lantern light. A tavern champion in his thirties with tousled hair, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, leather waistcoat, tight leather trousers, leaning over the bar to raise a goblet, seen from behind, grinning back. The entire row of drinkers raises its goblets to his seat rather than to him."
+ },
+ "pe19": {
+  "k": "softA",
+  "i": 11,
+  "text": "Olive, denim blue and apricot palette, sunny orchard. A handsome man orchard hand of forty in snug blue jeans stretching on tiptoe for a peach although several hang right beside his hand, seen from behind, round firm bubble-shaped seat. Three grown women with empty baskets sit in a row on a wall, in no hurry at all."
+ },
+ "pe20": {
+  "k": "softA",
+  "i": 12,
+  "text": "Deep indigo and glowing orange palette. An enormous harvest moon with a soft vertical cleft, unmistakably like a perfect round bottom, rising behind a black orchard ridge. Three farmers in the foreground have politely taken off their hats."
+ },
+ "pe21": {
+  "k": "softA",
+  "i": 13,
+  "text": "Earth brown, apricot and olive palette, orchard path at night. A freshly dug pit in the perfect shape of two round lobes side by side, lined with giant peach stones, badly hidden under a few leaves. A puzzled soldier leans over it with a lantern and compares the outline with the back of his own trousers."
+ },
+ "pe22": {
+  "k": "softA",
+  "i": 14,
+  "text": "Moss green, leather brown and apricot palette, locked garden gate at dusk. An orchard keeper in her thirties with a copper braid, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, green blouse, short brown leather shorts over sheer tights, tall boots, seen from behind leaning on the gate, warning look over her shoulder. Three knights have stopped at a rope barrier with their helmets in their hands."
+ },
+ "pe23": {
+  "k": "softA",
+  "i": 15,
+  "text": "White, claret and slate palette, castle mounting yard. A cavalry officer in his thirties with a proud moustache, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, claret jacket, white breeches one size too small stretched to bursting, seams straining and two buttons flying off, stepping up to his horse, seen from behind. The horse has caught one button over its eye like a monocle and looks concerned."
+ },
+ "pe24": {
+  "k": "softA",
+  "i": 16,
+  "text": "Parchment, red wax and ink brown palette, law library. A lawyer-knight in his thirties with small spectacles and dark curls, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, skin-tight parchment-coloured breeches covered in ink flourishes and red wax seals, seen from behind, patient look back. An elderly notary crouches to press one more wax seal exactly in the middle of the left side."
+ },
+ "pe25": {
+  "k": "softA",
+  "i": 17,
+  "text": "Olive, gold and apricot palette, sunset landscape. Two perfectly round grassy hills side by side like an enormous bottom, rows of tiny peach trees on both slopes, a shaded valley between them with a small private gate. A travelling painter in the foreground has set up his easel and is blushing."
+ },
+ "bu01": {
+  "k": "redo2",
+  "i": 1,
+  "text": "Rose pink, pearl and teal palette, canal at night. A stout old pink water dragon as big as a barrel, entirely an animal, long catfish whiskers, heavy eyelids, four clawed legs and a finned tail, its round iridescent scaled rump toward us as it slips out of a fisherman's net like wet soap, floating bubbles everywhere, smug glance back. The fisherman is left holding an empty net."
+ },
+ "bu02": {
+  "k": "softA",
+  "i": 19,
+  "text": "Rose, teal and storm grey palette, open sea. A sleek pink sea wyrm beside a galleon, seen from behind, big round glossy scaled haunches lifted clear of the water, tail looped around the mast. Every sailor has moved to the same side to look and the ship is leaning."
+ },
+ "bu03": {
+  "k": "softA",
+  "i": 20,
+  "text": "Magenta, opal and midnight teal palette, stormy harbour. An immense crowned sea dragon seen from behind, two vast opalescent round haunches like palace domes, regal look back over its wings. A row of admirals on the quay salutes, each at a slightly wrong height, bubbles everywhere."
+ },
+ "bu04": {
+  "k": "softA",
+  "i": 21,
+  "text": "Plum, black and lantern amber palette, rope bridge over a canal. A lean woman thief of thirty-five with a black bob under a hood, tight black leather trousers and a half-cloak, seen from behind strolling across the bridge, round high seat, a stolen purse swinging from one finger. In the foreground a dozen guards follow at a very respectful walking pace."
+ },
+ "bu05": {
+  "k": "softA",
+  "i": 22,
+  "text": "Plum, rose and moonlight palette, rooftops. A woman thief with a black bob and glossy violet leggings walking along a roof ridge, seen from behind, very round bubble-shaped seat, smirk over her shoulder. Two guards who were watching her have walked straight into the same chimney."
+ },
+ "bu06": {
+  "k": "softA",
+  "i": 23,
+  "text": "Black, crimson and moonlight blue palette, palace bedroom window. A woman assassin with a black bob in fitted black and crimson leathers, crossed daggers at the small of her back, seen from behind stepping out through the window, very round bubble-shaped seat framed by the moon, amused glance back. The elderly duke she came for sits up in bed, unharmed, waving goodbye."
+ },
+ "bu07": {
+  "k": "softA",
+  "i": 24,
+  "text": "Canal green, black and cream palette, misty canal. A handsome man gondolier in a striped shirt, straw hat and high-waisted skin-tight black trousers, poling from the stern, seen from behind, two very round firm seat muscles. Every passenger in the gondola has turned round on the bench to face him."
+ },
+ "bu08": {
+  "k": "softA",
+  "i": 25,
+  "text": "Teal, black and mist grey palette, lagoon at dawn. A glossy black water horse walking away from us through the shallows, seen from behind, high round hindquarters and a long tail of dripping weed, looking back with heavy eyelids. A line of dazed travellers is wading after it, luggage and all."
+ },
+ "bu09": {
+  "k": "softA",
+  "i": 26,
+  "text": "Rose, gold and midnight blue palette, circus tent. A rope dancer in her thirties with pinned-up golden curls, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, spangled pink circus leotard over shimmering rose tights, gold heels, seen from behind and close on the high wire, holding a parasol, playful look back. In the safety net below lie several members of the audience."
+ },
+ "bu10": {
+  "k": "softA",
+  "i": 27,
+  "text": "White, wine red and walnut palette, fencing hall. A lean silver-haired man fencing master in skin-tight white breeches holding a very deep lunge, seen from behind, two round firm seat muscles. The gallery is packed with adult students paying full attention, and not one of them is looking at the sword."
+ },
+ "bu11": {
+  "k": "redo2",
+  "i": 2,
+  "text": "Pink, copper and aqua palette, alchemist's soap works. A stunning woman soapmaker in her thirties with a messy brown bun, white blouse tied at the waist, skin-tight pink satin pencil skirt slit up the back, black seamed stockings, stirring a big copper vat with a long paddle, seen from behind, smile over her shoulder. The king himself stands in the queue holding a small soap dish."
+ },
+ "bu13": {
+  "k": "softB",
+  "i": 0,
+  "text": "Teal, black and cream palette, canal at dusk. A centaur seen from behind wading down a canal, striped gondolier shirt and straw hat above, enormous glossy round black horse hindquarters below, long pole over one shoulder. Ladies on a balcony are throwing roses, all of them aimed low."
+ },
+ "bu18": {
+  "k": "softB",
+  "i": 1,
+  "text": "Pink, sky blue and circus gold palette, circus ring. A muscular man acrobat in pink tights and little blue shorts springing seat-first off a giant drum, seen from behind in mid-air, very round bubble-shaped seat, and a knight in full armour who has just bounced off it is sailing away over the crowd."
+ },
+ "bu19": {
+  "k": "redo2",
+  "i": 3,
+  "text": "Navy, gold and silver palette, hall of mirrors. A dandy of forty with grey curls in a cropped tailcoat and tight navy trousers strolls away from us down the middle of the picture, seen from behind and close, round bubble-shaped seat, and the tall mirrors on both sides show him from behind as well. A butler with a tray has turned to look so fast that he is drawn with two overlapping heads."
+ },
+ "bu20": {
+  "k": "softB",
+  "i": 3,
+  "text": "Denim, brick and dust palette, city gate. Three strapping handsome dockers in their thirties, broad muscular backs, braces, tight work trousers, big round muscular seats, charging away from us through a narrow archway and jammed in it side by side, all seen from behind, while one small guard still holds up his hand to stop them."
+ },
+ "bu21": {
+  "k": "softB",
+  "i": 4,
+  "text": "Violet, gold and candle brown palette, wizard's library. A wizard in his thirties with long dark hair and a short beard, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, clinging violet silk robe, seen from behind, a half-finished glowing spell fizzling out in his raised hand because his head is turned completely the wrong way, toward a shapely silhouette leaving through the door. His owl has a wing over its eyes."
+ },
+ "bu22": {
+  "k": "softB",
+  "i": 5,
+  "text": "Rose, gold and cobble grey palette, narrow city street. Two fat round-rumped armoured lizard beasts that have backed into each other seat to seat, shock lines and cobbles flying, both drivers climbing down to exchange papers with cold politeness."
+ },
+ "bu23": {
+  "k": "softB",
+  "i": 6,
+  "text": "Gold, plum and dawn grey palette, rooftops. A lean man messenger of thirty-five in shiny gold satin hot pants over dark running tights, seen from behind sprinting across a roof with a sealed letter, round high bubble-shaped seat, speed lines. A carrier pigeon with the same letter is far behind and out of breath."
+ },
+ "bu24": {
+  "k": "softB",
+  "i": 7,
+  "text": "Silver, rose and midnight palette, ballroom lanterns. A dancer in her thirties with long black hair, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, spinning away from us, seen from behind, a sheer glittering silver skirt whirling over a rose leotard and shimmering tights, arms raised. The violinist has bowed straight through his violin."
+ },
+ "bu25": {
+  "k": "softB",
+  "i": 8,
+  "text": "Rose, gold and black water palette, night lagoon. A floating ballroom made of two enormous round glass domes side by side, glowing from inside, unmistakably like a bottom, reflected in the water. A gondola of tourists has stopped for the view and is slowly drifting into a lamp post."
+ },
+ "pi01": {
+  "k": "softB",
+  "i": 9,
+  "text": "Lavender, cream and stone grey palette, fantasy temple of cushions, tall pillars and tasselled banners. A stunning temple priestess in her thirties in a white silk headscarf, fitted floor-length lavender satin gown hugging her hips, carrying a tower of cushions down the aisle, seen from behind, innocent look back. One long bench has been nudged clean over and an old man in a robe sits politely on the floor."
+ },
+ "pi02": {
+  "k": "softB",
+  "i": 10,
+  "text": "Violet, cream and stone palette, fantasy temple dining hall with cushion banners. A stunning temple priestess in her thirties in a white silk headscarf, fitted deep violet satin gown with an open back, sitting on the exact middle of a long wooden bench, seen from behind, demure look over her shoulder, the bench bent like a bow. At each end a small elderly woman has been lifted clear off the floor, still eating soup."
+ },
+ "pi03": {
+  "k": "softB",
+  "i": 11,
+  "text": "White, violet and dawn gold palette, temple gate under siege. A stunning serene high priestess in her thirties in a white silk headscarf and a fitted white satin gown with violet and gold trim, seen from behind standing calmly in the gateway, one hand on each door, unbothered look back. A battering ram has bounced off her and snapped, and its crew have sat down on it to discuss the matter."
+ },
+ "pi04": {
+  "k": "softB",
+  "i": 12,
+  "text": "Plum, brass and stone palette, castle doorway. A huge doorman in his thirties with a ginger beard, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, enormous shoulders, plum tailcoat, small hat, tight cream breeches, seen from behind, filling the doorway from frame to frame. A visiting family of grown-ups with suitcases is waiting and has set up a small table for lunch."
+ },
+ "pi05": {
+  "k": "softB",
+  "i": 13,
+  "text": "Plum, iron and autumn brown palette, castle gate. A gigantic man in his thirties with a ginger beard, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, bare muscular arms, sleeveless plum coat with iron hinges, tight brown leather breeches, standing in the gateway in place of the door, seen from behind, a brass door knocker hanging from the back of his belt, amused look back. A postman is using the knocker."
+ },
+ "pi06": {
+  "k": "softB",
+  "i": 14,
+  "text": "Lilac, stone and sunset palette, castle battlements. A colossal man in his thirties with a ginger beard, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, standing in line with the castle wall as a part of it, quilted lilac breeches tight over a colossal round seat, seen from behind, guards patrolling along his shoulders and laundry hung from his belt."
+ },
+ "pi07": {
+  "k": "redo2",
+  "i": 2,
+  "text": "Plum, cream and firelight palette, cosy inn. A stunning woman innkeeper in her thirties with a messy copper bun, off-the-shoulder cream blouse, tight laced plum bodice, short tight plum skirt over dark stockings, a huge apron bow tied at the back, seen from behind wiping down a long bench with a cloth, cheerful look back. Six guests stand in a row holding their soup bowls because she has not finished."
+ },
+ "pi08": {
+  "k": "softB",
+  "i": 16,
+  "text": "Lilac, white and thunder blue palette, high mountains. A gigantic ox made of soft cumulus cloud lowering its billowing two-lobed rump onto a mountain peak, seen from behind, tufted tail, contented face turned back. A climber who was nearly at the top is reconsidering."
+ },
+ "pi09": {
+  "k": "softB",
+  "i": 17,
+  "text": "Lilac, cream and steel palette, castle rampart. A knight in his thirties with tousled brown hair, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, sleeveless diamond-quilted lilac doublet, bare muscular arms, tight quilted breeches, seen from behind, helmet under one arm, tender look back. A cat and two kittens are asleep on his shoulder and in the crook of his back, and he is standing perfectly still out of courtesy."
+ },
+ "pi10": {
+  "k": "softB",
+  "i": 18,
+  "text": "Wine, gold and firelight palette, drawing room. A handsome silver-haired baron of fifty in a button-tufted wine velvet suit, the tufted seat of his trousers as big, round and padded as the finest armchair, bends down to tend the fire, seen from behind and close. A short-sighted guest with a cup of tea has turned round and is lowering himself onto him by mistake. There is no other furniture in the picture."
+ },
+ "pi11": {
+  "k": "redo2",
+  "i": 9,
+  "text": "Denim, brass and violet palette, workshop. A stunning woman upholsterer in her thirties with a red headscarf, white blouse knotted at the waist, skin-tight blue jeans, tool belt, tack hammer in hand, one knee up on the seat of a half-finished golden throne, seen from behind and close, grin over her shoulder. Behind her a crowned king waits his turn on a hard wooden stool."
+ },
+ "pi13": {
+  "k": "softB",
+  "i": 20,
+  "text": "Lilac, white and dusk blue palette, valley village. A sleeping giant made entirely of cloud seen from behind, two vast soft round lobes resting gently on the roof of an inn, chimney smoke curling round them. Villagers below hold umbrellas and tiptoe with a finger to their lips."
+ },
+ "pi18": {
+  "k": "softB",
+  "i": 21,
+  "text": "Violet, gold and candle palette, throne antechamber. A curvy woman steward with a severe bun and a very tight violet pencil skirt, seen from behind, round bubble-shaped seat, one hand offering a tiny velvet stool to an armed warlord three times its size, who is meekly sitting down on it."
+ },
+ "pi19": {
+  "k": "softB",
+  "i": 22,
+  "text": "Lilac, cream and moonlit green palette, meadow. A huge woolly beast asleep face-down, seen from behind, enormous round fluffy rump highest, rising like a hill. A line of sheep is waiting to jump over it and the first one has fallen asleep in mid-air."
+ },
+ "pi20": {
+  "k": "softB",
+  "i": 23,
+  "text": "Lilac, grey and battlefield brown palette. An enormous shaggy lilac ogre-beast seen from behind lowering its vast round furry rump onto a wooden siege tower, the tower bending. The soldiers are climbing out in an orderly line, the last one holding the door."
+ },
+ "pi21": {
+  "k": "softB",
+  "i": 24,
+  "text": "Slate, cream and moonlight palette, castle courtyard at night. A burglar in his thirties in a black mask, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, sleeveless top, tight black trousers, landed seat-first on a cart of pillows, seen from behind, feathers everywhere, one thumb up, sheepish grin back. Two guards are applauding politely."
+ },
+ "pi22": {
+  "k": "softB",
+  "i": 25,
+  "text": "Violet, black and candle gold palette, dark hall. A wide plump faintly breathing armchair creature seen from behind, two big round button-tufted cushions toward us, a single grey coat laid over its back. A long line of armoured knights stands waiting rather than move the coat."
+ },
+ "pi23": {
+  "k": "softB",
+  "i": 26,
+  "text": "Cream wool, lilac and brown palette, barracks. A skinny man recruit of thirty-five in absurdly thick quilted woollen drawers and boots, seen from behind, gigantic round padded seat on thin legs, twisting to see himself in a small shaving mirror, very pleased. His sergeant has covered his own eyes."
+ },
+ "pi24": {
+  "k": "softB",
+  "i": 27,
+  "text": "Purple, gold and claret palette, throne hall. A stunning woman chancellor in her thirties with upswept dark hair and a tight corset laced at the back over a tiny waist, long toned legs in dark stockings, seen from behind, wearing a gigantic ceremonial bustle of two great round purple silk cushions with gold cords and tassels, haughty look back. Two footmen carry the back of the bustle on a stretcher and a herald with a trumpet announces it separately."
+ },
+ "pi25": {
+  "k": "softB",
+  "i": 28,
+  "text": "Violet, campfire gold and night blue palette, army camp. The generals' pavilion, made of two gigantic round violet cushions side by side like a bottom, plain banners on top, lamplight glowing from the entrance between them. Sentries stand guard on either side with completely straight faces."
+ },
+ "st01": {
+  "k": "firmA",
+  "i": 0,
+  "text": "Steel blue, iron and red palette, castle gate. A sergeant in his forties with a neat moustache and stubble, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, chainmail shirt cinched at the waist, two polished round steel seat plates over tight leather trousers, seen from behind holding a halberd, long-suffering look back. A recruit is using the left plate as a shaving mirror."
+ },
+ "st03": {
+  "k": "firmA",
+  "i": 1,
+  "text": "Mirror steel, gold and red palette, battlefield at dawn. A moustached man lord-marshal in magnificent polished plate, seen from behind on a hill, two huge mirror-bright domed rear plates reflecting the whole kneeling army, red cape swept aside. The enemy army in the distance is kneeling too."
+ },
+ "st04": {
+  "k": "firmA",
+  "i": 2,
+  "text": "Iron grey, copper and coal palette, workshop. A small clockwork mule seen from behind, two oversized round riveted hindquarter plates with a big brass gear between them, its unfinished front half just a bucket on a stool. The inventor proudly oils the finished end."
+ },
+ "st05": {
+  "k": "firmA",
+  "i": 3,
+  "text": "Steel, brass and dust palette, battlefield. A clockwork warhorse galloping away, seen from behind, two huge round brass-rimmed steel hindquarters, glowing joints, tail of chains. Its rider fell off long ago and is running after it, saluting."
+ },
+ "st06": {
+  "k": "firmA",
+  "i": 4,
+  "text": "Dark steel, furnace orange and soot palette, giant foundry. A clockwork beast as big as a cathedral seen from behind, two immense riveted domes for a rump, engineers on scaffolding polishing them. The front half is a plain wooden crate with a painted smile."
+ },
+ "st07": {
+  "k": "redo2",
+  "i": 3,
+  "text": "Forge orange, leather brown and steel palette, smithy. A stunning woman blacksmith in her thirties with a red bandana, soot on one cheek, toned arms, sleeveless linen top knotted at the waist, tight leather work trousers, apron strings tied at the back, seen from behind at her anvil with a hammer on her shoulder, amused look back. A queue of perfectly healthy knights, already in full armour, stretches out of the door."
+ },
+ "st08": {
+  "k": "firmA",
+  "i": 6,
+  "text": "Bronze, verdigris and dusk blue palette, bell tower. A squat golem whose body is a great bronze church bell with two round cheeks at the back, stubby legs, seen from behind, looking back mildly. A monk with a padded mallet is deciding which side to ring first."
+ },
+ "st09": {
+  "k": "firmA",
+  "i": 7,
+  "text": "Grey steel, blue and mud palette, marching column. A pikeman in his thirties with a cheerful grin, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, short mail shirt, tight grey hose and two round steel seat plates, seen from behind, last in a very long column of soldiers. Behind him every mounted officer has chosen to ride at the back, nodding approval."
+ },
+ "st10": {
+  "k": "firmA",
+  "i": 8,
+  "text": "Steel, copper and straw palette, armoury. A curvy woman knight with a blonde braid in skin-tight riveted plate, double rows of bolts over very round steel hips, seen from behind tightening one more bolt with a long wrench. An assistant holds a bucket full of spare bolts."
+ },
+ "st11": {
+  "k": "firmA",
+  "i": 9,
+  "text": "White, steel and cavalry red palette, parade ground. A vain man cavalry officer with a plumed helmet, short jacket and white breeches, one gleaming double-domed steel plate strapped over his round seat and no armour anywhere else, seen from behind. An arrow is bouncing off the plate and he looks vindicated."
+ },
+ "st13": {
+  "k": "firmA",
+  "i": 10,
+  "text": "Bronze, gold and midnight blue palette, bell tower. A smith in her thirties with a red bandana, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, toned arms, leather top, a short bronze skirt shaped like two gleaming round bells, tall boots, seen from behind and close, hammer over her shoulder, proud look back, sound rings spreading left and right. The pigeons on the beam are all wearing tiny earmuffs."
+ },
+ "st18": {
+  "k": "firmA",
+  "i": 11,
+  "text": "Bright steel, orange cloth and walnut palette, armoury. A knight in her thirties with a messy brown bun, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, linen shirt knotted at the waist, dark leggings under two domed steel plates, seen from behind, twisting round to polish the plates with a cloth and a critical eye. The left side shines like a mirror, the right side is still dull."
+ },
+ "st19": {
+  "k": "firmA",
+  "i": 12,
+  "text": "Slate, red and dawn palette, training yard. A stern woman drill instructor of forty in tight grey breeches, tall boots and a short red coat, seen from behind, round bubble-shaped seat, one boot raised. A line of adult recruits is in mid-air, all travelling in the same direction, looking motivated."
+ },
+ "st20": {
+  "k": "firmA",
+  "i": 13,
+  "text": "Forge orange, black and leather palette, smithy at night. A powerful woman smith with a long black braid, leather trousers and apron, seen from behind swinging a huge hammer overhead, broad round muscular seat braced, sparks. On the anvil a villain's empty helmet waits with its visor wide open like a worried mouth."
+ },
+ "st21": {
+  "k": "firmA",
+  "i": 14,
+  "text": "Bronze, steel and moonlight palette, castle gate. A bronze guardian statue of a stout soldier seen from behind with two bell-round cheeks, sound rings spreading. The attacker's sword has bent into a perfect curve around them and he is staring at it in silence."
+ },
+ "st22": {
+  "k": "firmA",
+  "i": 15,
+  "text": "Steel, lantern gold and night blue palette, castle wall. Four stout men guards in mail and round steel seat plates sitting in a row along a wall, seen from behind, eight polished domes in the lantern light, all four heads turned back at once. A spy on tiptoe has frozen."
+ },
+ "st23": {
+  "k": "firmA",
+  "i": 16,
+  "text": "Steel, copper and walnut palette, armoury. A stunning woman knight in her thirties with long dark red hair, tight laced leather corset, skin-tight brown breeches, buckling on short layered steel hip plates, thigh boots, seen from behind, pleased look back. The armourer beside her holds two dinner-plate-sized pieces left over, puzzled."
+ },
+ "st24": {
+  "k": "firmA",
+  "i": 17,
+  "text": "Steel, gold and shadow palette, castle armoury. An empty enchanted suit of rear armour floating on a stand, two magnificent domed steel cheeks glowing softly, nobody inside. An old curator on a stool dusts it with a feather duster and great respect."
+ },
+ "st25": {
+  "k": "firmA",
+  "i": 18,
+  "text": "Dark steel, furnace orange and snow palette, winter fortress. A fortress armoury with two immense riveted steel domes side by side, unmistakably like a bottom, furnace light glowing in the gap between them. A guide in front of a small tour group points at it with a completely serious face."
+ },
+ "ma01": {
+  "k": "firmA",
+  "i": 19,
+  "text": "Ivory, grey and studio brown palette, sculptor's yard. A tall raw block of white marble of which only the middle is finished: the slender waist, slim hips and perfect round high seat of an adult woman in smooth polished stone, carved like an ancient Venus, everything above and below still rough uncut block, seen from behind. The dusty sculptor sits back with a sandwich, finished for the day."
+ },
+ "ma02": {
+  "k": "firmA",
+  "i": 20,
+  "text": "Ivory, grey and gallery red palette, museum hall. A white marble statue of an adult woman with a slim graceful back, tiny waist, long slender legs and a big round high seat, carved like an ancient Venus with drapery slipping below the seat, standing on a plinth, seen from behind, the stone left rough and unfinished above the shoulders. A crowd of critics in black nods, and one of them is dabbing his eyes with approval."
+ },
+ "ma03": {
+  "k": "firmA",
+  "i": 21,
+  "text": "Ivory, gold and dusk palette, grand museum. A living marble statue of an adult woman with carved piled hair and gold-filled cracks, clinging carved drapery, seen from behind stepping down from her plinth, large perfectly round seat. The audience on the benches is already reaching for its coats to follow."
+ },
+ "ma04": {
+  "k": "firmA",
+  "i": 22,
+  "text": "Black, silver and pale grey palette, candlelit crypt. A pale vampire valet in his thirties with slick black hair, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, silver waistcoat, very tight pearl-grey evening trousers gleaming in the candlelight, seen from behind at a mirror that shows only a floating tray. A small old servant beside him describes the view to him, with enthusiastic gestures."
+ },
+ "ma05": {
+  "k": "firmA",
+  "i": 23,
+  "text": "White, black and moonlight palette, castle balcony. A pale man vampire viscount with slick black hair in white satin breeches and a short black tailcoat, seen from behind standing extremely upright, two round firm seat muscles, cane in hand. On the wall a row of slouching ancestors in portraits has straightened up."
+ },
+ "ma06": {
+  "k": "redo2",
+  "i": 8,
+  "text": "Moon white, black and wine red palette, castle tower at night. A pale man vampire count of forty with slick black hair in tight moon-white breeches, seen from behind and close, great black cape with a red lining flung open to both sides like curtains, very round firm seat glowing as brightly as the single full moon above him. Bats have arranged themselves politely on either side."
+ },
+ "ma07": {
+  "k": "firmA",
+  "i": 25,
+  "text": "Grey, brass and gallery red palette, museum. A stunning woman museum guard in her thirties in a peaked cap, fitted grey jacket, very tight short grey uniform skirt, black seamed stockings, heels, keys at her belt, seen from behind beside a velvet rope, cool look over her shoulder. Every visitor has turned away from the statues to look at her instead."
+ },
+ "ma08": {
+  "k": "firmA",
+  "i": 26,
+  "text": "Weathered stone, slate and dawn pink palette, cathedral roof. A plump stone gargoyle crouched on a ledge with its big round rump toward us, folded wings, tail over the edge, bored look back. Down in the square the whole market has moved to this side."
+ },
+ "ma09": {
+  "k": "firmA",
+  "i": 27,
+  "text": "Linen, marble white and brown palette, sculptor's studio. A sculptor in his thirties with messy dark hair, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, shirtless under an apron, marble dust on his back, tight linen trousers with his own two dusty handprints on the seat, chisel in the back pocket, seen from behind, studying the back of a draped marble statue whose seat matches his exactly."
+ },
+ "ma10": {
+  "k": "firmA",
+  "i": 28,
+  "text": "White, gold and parliament green palette, debating chamber. A tall noblewoman of forty with piled black hair in a clinging white column gown, seen from behind, all her weight on one hip in an absurdly strong pose, very round bubble-shaped seat. Three elderly ministers are quietly handing in their chains of office."
+ },
+ "ma11": {
+  "k": "firmB",
+  "i": 0,
+  "text": "White, sandstone and sky palette, ruined stadium. A muscular silver-haired man athlete in a short white tunic and fitted trunks, seen from behind, frozen in a discus throw with no discus, powerful round seat. Ivy has grown up one leg and a bird has nested on his outstretched hand."
+ },
+ "ma13": {
+  "k": "firmB",
+  "i": 1,
+  "text": "Weathered stone, gold and storm blue palette, cathedral at night. A handsome winged gargoyle man carved from grey stone, broad muscular back, narrow waist, great bat wings, big round smooth stone seat, bracing the cathedral wall with both arms, seen from behind and below, patient look back. A bishop drinks tea at a window and has not noticed."
+ },
+ "ma18": {
+  "k": "firmB",
+  "i": 2,
+  "text": "White, violet and stone palette, ruined temple. An oracle in his thirties with dark curls and a laurel wreath, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, one-shouldered white toga slipping low down his back and clinging to his seat, looking over his shoulder into a hand mirror and nodding at what he sees, seen from behind. A goat beside him nods too."
+ },
+ "ma19": {
+  "k": "firmB",
+  "i": 3,
+  "text": "Snake green, bone and stone palette, ruins. A curvy gorgon woman with living snakes for hair in a skin-tight green scaled gown, seen from behind glancing back over her shoulder, huge round bubble-shaped seat. Three knights have turned to stone, all staring slightly too low, and one snake is rolling its eyes."
+ },
+ "ma20": {
+  "k": "firmB",
+  "i": 4,
+  "text": "Ice blue, white and gold palette, snowfield. Two round frozen hills side by side like a bottom under clear blue ice, piles of gold coins and a very surprised knight frozen inside. A banker in a fur hat stands in front with a clipboard, unmoved."
+ },
+ "ma21": {
+  "k": "firmB",
+  "i": 5,
+  "text": "Ivory, velvet red and shadow palette, museum at night. A marble statue of an adult woman in carved drapery seen from behind on a plinth behind a velvet rope, perfectly round seat. Her stone hand has caught a thief's gloved hand in mid-reach and she has not otherwise moved."
+ },
+ "ma22": {
+  "k": "firmB",
+  "i": 6,
+  "text": "Honey amber, brown and lamplight palette, workshop. A glossy freshly varnished stone creature with a big round rump stuck fast to a bench, seen from behind, strings of amber lacquer, annoyed look back. The man who sat down beside it is also stuck and is pretending otherwise."
+ },
+ "ma23": {
+  "k": "redo2",
+  "i": 4,
+  "text": "White, gold and museum grey palette, empty gallery at night. A long white enchanted drape with a gold hem floats upright in the air and keeps the full rounded hourglass shape of a dancer who is not there. Four elderly scholars with notebooks and a picnic hamper are waiting hopefully."
+ },
+ "ma24": {
+  "k": "firmB",
+  "i": 8,
+  "text": "Ivory, gold and wine palette, dressing room. An ivory and gold corset on a carved stone form with huge sweeping round hips, seen from behind, laces drawing themselves tight in the air. Every chair and lamp in the room is standing up very straight."
+ },
+ "ma25": {
+  "k": "firmB",
+  "i": 9,
+  "text": "White marble, gold and cypress green palette, golden hour. A white marble temple with two perfect round domes side by side like a bottom, long steps, cypress trees. Two architects in the foreground argue, both drawing the same curve in the air."
+ },
+ "gr01": {
+  "k": "firmB",
+  "i": 10,
+  "text": "Sandstone, rust and sky palette, quarry. A quarry worker in her thirties with a long blonde braid, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, strong shoulders, cropped vest, short frayed canvas shorts, work boots, a boulder on each shoulder, seen from behind walking up a ramp, easy smile back. Beside her three men share the weight of one small rock."
+ },
+ "gr02": {
+  "k": "firmB",
+  "i": 11,
+  "text": "Stone grey, fur brown and torchlight palette, castle corridor. A stunning blonde-braided giantess in her thirties, strong shoulders, cropped fur top, skin-tight brown leather leggings, fur-topped boots, seen from behind walking through a stone doorway that has cracked outward in the exact shape of her hips. A mason is already holding a measuring tape and sighing."
+ },
+ "gr03": {
+  "k": "firmB",
+  "i": 12,
+  "text": "Granite, amber and storm palette, mountain pass. A stunning blonde-braided woman as tall as a castle, in her thirties, strong shoulders, cropped hide top, hide hot pants with a cheeky high cut, stone belt, seen from behind, a whole mountain split in two where her hip bumped it, mild look back. A goat on the left half stares at a goat on the right half."
+ },
+ "gr04": {
+  "k": "firmB",
+  "i": 13,
+  "text": "Moss green and stone grey palette, cave mouth. A squat stone troll that is almost entirely round rump with moss in the crack lines, tiny horned head peering back over it, seen from behind. A hiker has laid out her picnic on it and is only now looking up."
+ },
+ "gr05": {
+  "k": "firmB",
+  "i": 14,
+  "text": "Stone, heather and overcast palette, hillside. A crouching troll seen from behind that looks exactly like two enormous round boulders, one sleepy eye open far above. A surveyor with a tripod is very slowly crossing something out on his map."
+ },
+ "gr06": {
+  "k": "firmB",
+  "i": 15,
+  "text": "Cliff grey, waterfall white and pine palette, giant valley. A troll as big as a cliff seen from behind, two vast round granite cheeks, waterfalls off its shoulders, pines on its back. Climbers with ropes and a small camp are halfway up the left one, and it is trying not to giggle."
+ },
+ "gr07": {
+  "k": "redo2",
+  "i": 4,
+  "text": "Tartan red, moss and mountain grey palette, high pass. A red-haired highlander in his thirties, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, bare back, fur mantle on one shoulder, tartan kilt flying up in a gust over short tight dark shorts, axe on his shoulder, seen from behind climbing a steep path just above us. A line of travellers is studying the scenery very hard in every other direction, all blushing."
+ },
+ "gr08": {
+  "k": "firmB",
+  "i": 17,
+  "text": "Sandstone, cream wool and dust palette, quarry. A stone-fleeced ram charging backwards, huge round woolly rump first, straight through a wall toward us, seen from behind, curled horns, calm face looking the other way, rubble flying. The foreman has stepped aside with his tea."
+ },
+ "gr09": {
+  "k": "firmB",
+  "i": 18,
+  "text": "Snow white, fur brown and steel palette, snowy field. A tall woman warrior of thirty-five with a golden braid in fur-trimmed leather hot pants over thick wool tights, twin axes across her back, seen from behind walking away, very round muscular bubble-shaped seat. Eleven enemy warriors kneel in the snow with their hands up, blushing."
+ },
+ "gr10": {
+  "k": "firmB",
+  "i": 19,
+  "text": "Denim, sandstone and dust palette, quarry. A foreman in his forties in a flat cap, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, rolled sleeves, braces, very tight worn jeans, lifting a boulder from a deep squat, seen from behind. On wooden benches beside him the whole village is watching, with snacks."
+ },
+ "gr11": {
+  "k": "firmB",
+  "i": 20,
+  "text": "Olive grey, hide brown and torchlight palette, cave hall. A stunning green-skinned ogress in her thirties with small neat tusks and a bone through her black bun, strong shoulders, hide halter top and skin-tight patched brown leather trousers that cover her completely, sitting sideways on a treaty table with her back to us, wicked look over her shoulder, her seat covering most of the parchment and one diplomat's hat. The diplomats are signing around the edges."
+ },
+ "gr13": {
+  "k": "firmB",
+  "i": 21,
+  "text": "Tartan red, dust and granite palette, steep slope. A highlander in his thirties with great curling ram's horns, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, bare back, tartan kilt flying up over short tight dark shorts, charging downhill away from us, seen from behind, a landslide racing him and losing."
+ },
+ "gr18": {
+  "k": "firmB",
+  "i": 22,
+  "text": "Slate, ochre and dust palette, foot of a cliff. Two enormous round boulders side by side like a bottom, seen from below, just beginning to roll toward us. A tiny knight holds up a tiny shield and reconsiders his career."
+ },
+ "gr19": {
+  "k": "redo2",
+  "i": 5,
+  "text": "Firelight, tartan red and hide brown palette, mead hall. A cheerful brawl of handsome muscular men in their thirties, bare backs, tight leather trousers, big round muscular seats all turned to us, lifting benches over their heads. In the middle a woman calmly eats her dinner while ducking a chair."
+ },
+ "gr20": {
+  "k": "firmB",
+  "i": 24,
+  "text": "Canvas tan, golden light and cave blue palette. A woman adventurer in her thirties with loose red hair, white blouse and canvas trousers, has drunk a growth potion and it has all gone to her hips, which are now comically huge and round, golden stitches popping one by one along the seams, seen from behind, delighted look over her shoulder. Her companion holds a needle and thread and looks very worried."
+ },
+ "gr21": {
+  "k": "firmB",
+  "i": 25,
+  "text": "Stone grey, patched brown and sky palette, narrow mountain pass. A giant man in his thirties, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, tight patched breeches, bending over to tie his boot, seen from behind, his colossal round seat blocking the whole pass between the cliffs, apologetic look back. An army, a stagecoach and a goose are waiting."
+ },
+ "gr22": {
+  "k": "firmB",
+  "i": 26,
+  "text": "Ochre, slate and black palette, rocky plain. A vast chasm in the shape of two round lobes side by side, falling into darkness. A rope has been lowered into it and three explorers at the edge look down with lanterns, clearly disappointed."
+ },
+ "gr23": {
+  "k": "redo2",
+  "i": 6,
+  "text": "Granite, hide brown and torchlight palette, fighting ring. A massive bald man wrestler in thick knee-length hide breeches and fur boots, seen from behind with his fists on his hips, a huge belt with a granite buckle that sits at the back above his very round powerful seat. His opponent kneels and politely asks where he bought it."
+ },
+ "gr24": {
+  "k": "redo2",
+  "i": 7,
+  "text": "Black, gold and mountain blue palette, battlefield hill. A champion in his thirties, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, bare back, black and gold tartan kilt pulled smooth over his seat by the wind, tall boots, plain banners flying, seen from behind. The opposing army is already queuing to hand in its swords, and one soldier is fanning another."
+ },
+ "gr25": {
+  "k": "firmB",
+  "i": 29,
+  "text": "Terracotta, amber and violet dusk palette, desert. Two huge rounded sandstone buttes side by side exactly like a bottom, a dead straight road running between them. Two surveyors on mules have stopped, and one has taken off his hat."
+ },
+ "pe14": {
+  "k": "full",
+  "i": 0,
+  "text": "Rose, gold and claret palette, palace balcony at sunset. A stunning marchioness in her thirties with piled chestnut curls, skin-tight backless rose satin gown, and a dapper man tailor in skin-tight cream hose standing hip to hip with their backs to us, full figure, two very round behinds touching, both signing one long treaty on the balustrade. A clerk with a ruler checks that the join is straight."
+ },
+ "pe15": {
+  "k": "full",
+  "i": 1,
+  "text": "Molten gold, apricot and storm indigo palette, epic sky. A titanic divine peach hanging in the heavens like a god, unmistakably shaped like a perfect round bottom, velvety skin, deep cleft, crown of black leaves and antler branches, halo of light. Tiny worshippers kneel below, one of them holding a spoon."
+ },
+ "pe16": {
+  "k": "redo",
+  "i": 0,
+  "text": "Blazing gold, apricot and rose palette, sunrise over an orchard valley. A breathtaking adult goddess of dawn in her thirties with long golden hair, seen from behind, full figure, golden showgirl costume with a cheeky high cut over sheer shimmering tights, gold heels, sheer glittering skirt blown open to one side, sun halo around her hips, warm smile over her shoulder. A rooster on a fence below has fainted."
+ },
+ "pe17": {
+  "k": "full",
+  "i": 3,
+  "text": "Midnight blue, silver and peach palette, moonlit marble staircase. A stunning contessa in her thirties with chestnut hair coming loose, walking down the stairs, seen from behind, full figure, midnight-blue velvet gown open to the base of her spine and slit to the hip over a lace-topped silk stocking, shoes hooked on one finger, sly look back. The whole orchestra has followed her out and is still playing."
+ },
+ "bu12": {
+  "k": "redo",
+  "i": 1,
+  "text": "Navy, white and cannon gold palette, stern of a flagship. A commanding woman admiral of forty with a dark red ponytail, bicorne hat and parted tailcoat over fitted white breeches, seen from behind at the rail, very round bubble-shaped seat, telescope raised to the horizon. Behind her the whole crew stands in a perfect salute, all eyes slightly too low."
+ },
+ "bu14": {
+  "k": "full",
+  "i": 5,
+  "text": "Rose, white and gold palette, masked ballroom. A stunning woman in her thirties, swirling skin-tight backless pink gown slit to the hip, and a silver-haired man fencing master in skin-tight white breeches, both masked, dancing back to back, full figures, two round seats pressed together and neither willing to turn round, soap bubbles drifting. The candles have burned down to stubs and the band has grown very long beards."
+ },
+ "bu15": {
+  "k": "redo",
+  "i": 2,
+  "text": "Silver, pearl and midnight violet palette, black sea. A colossal full moon with its back turned to us, shaped like two smooth cratered round hills side by side, a sash of silver cloud across the top, waves rising in salute. A small embarrassed lighthouse has turned its lamp away."
+ },
+ "bu16": {
+  "k": "full",
+  "i": 7,
+  "text": "Pearl, hot rose and turquoise palette, ocean at night. An adult goddess of the sea with long flowing turquoise hair and a crown of coral, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, seen from behind, full figure, rising out of a wave in a clinging gown of rose pearl scales with a low open back, a train of sheer foam, playful glance back. The tide has rushed out and left three ships sitting on the sand."
+ },
+ "bu17": {
+  "k": "full",
+  "i": 8,
+  "text": "Sunset coral, navy and cream palette, harbour pier. A woman of forty with a dark red ponytail and an admiral's bicorne hat, loose shirt knotted at the waist, tiny striped booty shorts over shimmering navy tights, seen from behind, full figure, strolling down the pier, very full round bubble-shaped seat, wink over her shoulder. In the harbour an entire fleet is trying to dock in the same space."
+ },
+ "pi12": {
+  "k": "full",
+  "i": 9,
+  "text": "Violet, gold and candle palette, throne room heaped with cushions. A stunning grand duchess in her thirties with piled black hair and a small crown, skin-tight tufted violet velvet gown with a very low back and a high slit, seen from behind, full figure, lounging on her side across three hundred cushions, bored smouldering look back. One ambassador's waving hand and another's hat stick out from between the cushions."
+ },
+ "pi14": {
+  "k": "full",
+  "i": 10,
+  "text": "Oxblood, brass and firelight palette, dark drawing room. A monstrous button-tufted oxblood leather sofa rearing up on lion claw feet, two gigantic round tufted seat cushions toward us like a bottom, small glowing eyes in the armrests. A butler backs away slowly, holding a silver tray as a shield."
+ },
+ "pi15": {
+  "k": "full",
+  "i": 11,
+  "text": "Indigo, starlight gold and lilac palette, night sky over mountains. A mountain-sized handsome bearded god asleep on his front along the horizon, colossal muscular bare back, a silk sheet made of the night sky clinging to two colossal round hills at his seat, constellations stitched across it. A tiny attendant with a trumpet has been told to wake him and is clearly not going to."
+ },
+ "pi16": {
+  "k": "full",
+  "i": 12,
+  "text": "Indigo, lilac and starlight palette, cosmos. A breathtaking adult goddess of sleep in her thirties with long silver hair, seen from behind, full figure, reclining on a crescent moon, indigo showgirl bodysuit with a cheeky high cut over sheer shimmering tights, sheer star-dusted veil slipping off one hip, drowsy smile over her shoulder. Two small moons are leaning against her, fast asleep."
+ },
+ "pi17": {
+  "k": "full",
+  "i": 13,
+  "text": "Violet, candle gold and stained-glass palette, fantasy temple at night hung with cushion banners. A stunning high priestess in her thirties in a white silk headscarf, clinging violet silk evening gown with a low open back and a high slit, seen from behind, full figure, leaning on a carved rail, coloured light from the window falling across her gown, serene look back. The choir beside her holds one long note, every mouth open, every song book upside down."
+ },
+ "st12": {
+  "k": "full",
+  "i": 14,
+  "text": "Black steel, silver and red palette, battlefield at dusk. A woman general of forty with long platinum hair flying loose, in full black and silver plate armour polished like a mirror, two round domed plates at the back, tall steel boots, strides away from a surrendering army, long red cape swept aside by the wind, seen from behind, full figure, cool smile over her shoulder. The defeated soldiers are lowering their flags very slowly to make it last."
+ },
+ "st14": {
+  "k": "full",
+  "i": 15,
+  "text": "Iron, red and thunder palette, plain under siege. A walking fortress-beast made of interlocked shields, seen from behind, two enormous curved round shield walls like a giant armoured bottom, pennants on top, arrows bouncing off. An enemy commander has put down his sword and is taking notes."
+ },
+ "st15": {
+  "k": "full",
+  "i": 16,
+  "text": "Volcanic orange, black iron and ember palette, divine forge. A colossal muscular god of living iron with a glowing beard, seen from behind, broad iron back, two gleaming anvil-hard round iron glutes in a thong-cut chainmail loincloth over dark plate tights, tiny smiths hammering swords against them, sparks like stars. He is reading a very small book."
+ },
+ "st16": {
+  "k": "redo",
+  "i": 3,
+  "text": "Black gold, blazing white and steel palette, double eclipse. An adult goddess with long white hair in mirror-bright black-gold armour, seen from behind, full figure, two immense spherical polished rear plates on a slim gold belt over shimmering black tights, each plate eclipsing a sun, corona light all around her, cool look back. Astronomers below have dropped their telescopes."
+ },
+ "st17": {
+  "k": "redo",
+  "i": 4,
+  "text": "Crimson, white and polished steel palette, portrait studio. A moustached man lord-marshal of fifty posing proudly in a parade jacket, medals and skin-tight white parade breeches with two small polished steel domes strapped to the seat, seen from behind, full figure, noble gaze over his shoulder, heavy red drapes. The painter has run out of canvas and attached a second one below."
+ },
+ "ma12": {
+  "k": "full",
+  "i": 19,
+  "text": "Ermine white, crimson and gold palette, throne room. A bearded king in his forties, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, short ermine cape, crown, tight white court breeches, seen from behind, full figure, stretching with both arms beside an enormous throne whose cushion holds two deep round hollows that match him exactly. Courtiers are consulting an hourglass."
+ },
+ "ma14": {
+  "k": "redo",
+  "i": 5,
+  "text": "White marble, gold and sunrise palette, prow of a ruined temple. A winged living marble statue of an adult woman with laurel in her carved hair, seen from behind, striding away from us in windblown carved drapery that clings to a magnificent round marble seat, gold in the cracks. Scholars below applaud, all standing on this side."
+ },
+ "ma15": {
+  "k": "full",
+  "i": 21,
+  "text": "Dawn gold, marble white and mist blue palette, mountain valley. A mountain-high classical marble statue of a muscular man seen from behind in the tradition of ancient sculpture, smooth carved round marble seat, a cloak of stone over one shoulder, birds circling his hips. At his heels a pilgrim town has grown up with inns, stalls and viewing benches, all on this side."
+ },
+ "ma16": {
+  "k": "full",
+  "i": 22,
+  "text": "White, liquid gold and midnight palette, abstract heaven. A breathtaking adult goddess of proportion in her thirties with piled golden hair, seen from behind, full figure, white silk showgirl leotard with a cheeky high cut over sheer shimmering tights, gold heels, two mathematically perfect spheres for a seat, gold construction circles, arcs and compass lines drawn in the air around it, serene look back. A geometer on a cloud has snapped his compass."
+ },
+ "ma17": {
+  "k": "one",
+  "i": 0,
+  "text": "Candle amber, ivory and deep shadow palette, museum at midnight. A living white marble statue of a grown woman in long carved stone robes stepping down from her pedestal, seen from behind, full figure, curvy, gold-filled cracks in the stone, coy look over her shoulder, lit by one candle. The night watchman has dropped his lantern and taken off his hat."
+ },
+ "gr12": {
+  "k": "full",
+  "i": 24,
+  "text": "Fjord blue, fur brown and gold palette, crag above a fjord. A huge man jarl of forty-five with a braided blond beard, fur cloak blown aside and very tight hide trousers, seen from behind on a crag, two boulder-round muscular seat halves. On the longships below every rower has stopped rowing, and a poet beside him unrolls an extremely long scroll."
+ },
+ "gr14": {
+  "k": "full",
+  "i": 25,
+  "text": "Ivory, denim and mountain grey palette, alpine pass. A stunning green-skinned ogress bride in her thirties with small neat tusks and dark red curls, skin-tight backless stone-beaded white gown with a high slit, and a brawny groom in a flat cap, short jacket and tight jeans walking away arm in arm, seen from behind, full figures, two round seats bumping, a mountainside collapsing around them. The wedding guests are watching from the next mountain."
+ },
+ "gr15": {
+  "k": "full",
+  "i": 26,
+  "text": "Granite, amber window light and thunder blue palette, epic landscape. A living mountain god seen from behind, two colossal rounded granite slopes like a bottom with a small lit village nestled in the valley between them, pine trees, a belt of cloud, antler-like crags and a sleepy stone face looking back from the summit. The villagers are proudly raising a plain flag."
+ },
+ "gr16": {
+  "k": "full",
+  "i": 27,
+  "text": "Emerald, copper ore and gold palette, mountain range at sunset. An adult goddess of the earth with long mossy green hair and a crown of peaks, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, seen from behind, full figure, glittering copper evening gown striped like rock strata with a low open back and a high slit, mountains rising only to her waist, proud look back. A cartographer in a balloon has run out of paper."
+ },
+ "gr17": {
+  "k": "full",
+  "i": 28,
+  "text": "Sunrise rose, gold and fur brown palette, peak above the clouds. A stunning giant athletic woman in her thirties with a long blonde braid, strong shoulders, cropped fur top, tiny fur hot pants with a cheeky high cut, sitting on a mountain summit with her back to us, full figure, contented look over her shoulder. Two climbers have planted their small flag beside her out of politeness."
+ },
+ "pe01": {
+  "k": "babes",
+  "i": 0,
+  "text": "Apricot, moss and leather palette, peach orchard at sunset. A stunning freckled red-haired woman squire in her early thirties, hair pinned up messily, cropped leather vest, rolled shirt sleeves, skin-tight cream riding breeches, thigh-high boots, sword belt slung low on one hip, seen from behind from head to knee, hand on hip, confident half smile over her shoulder. A peach picker on a ladder behind her has reached for a peach and missed by a yard."
+ },
+ "pe12": {
+  "k": "babes",
+  "i": 0,
+  "text": "Peach, candle gold and walnut palette, portrait gallery at night. A stunning contessa in her thirties with piled dark chestnut hair and long white gloves, skin-tight peach satin gown ruched over the seat with a low laced back and a long train, seen from behind, full figure, leaning on a marble balustrade, smouldering look over her shoulder. Every family portrait on the wall shows an ancestor from behind. A footman is pouring wine beside the glass, onto his own shoe."
+ },
+ "pe26": {
+  "k": "third",
+  "i": 0,
+  "text": "Butter yellow, apricot and flour white palette, bakery at dawn. A baker in her thirties with a blonde plait and flour on one cheek, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, short tight apricot skirt, white blouse, apron tied in a big bow, sliding a tray of round golden buns out of the oven, seen from behind, warm smile back. A queue of townsfolk presses its noses flat against the window."
+ },
+ "pe27": {
+  "k": "third",
+  "i": 0,
+  "text": "Peach, straw gold and sky blue palette, summer fair. A woman fair queen in her thirties with strawberry-blonde waves and a flower crown, checked blouse and blue denim shorts with a winner's rosette pinned to the back pocket, glamorous figure with very round hips, stands beside a table of prize fruit, seen from behind, wink over her shoulder. Three judges are holding up magnifying glasses, none of them to the fruit."
+ },
+ "pe28": {
+  "k": "third",
+  "i": 0,
+  "text": "Leaf green, rose and apricot palette, manor garden. A gardener in his thirties with dark curls, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, shirtless, braces hanging down, tight buff breeches, trimming a hedge into two perfect round globes, seen from behind, easy grin back. On the terrace a duchess and her friends have let the tea overflow the cups."
+ },
+ "pe30": {
+  "k": "third",
+  "i": 0,
+  "text": "Moss green, bark brown and blossom pink palette, ancient grove. A dryad, a grown woman of living wood with smooth bark-brown skin, hair of pink blossom and a gown of leaves, hips as round as the two halves of a peach, steps out of a split tree trunk, seen from behind, mischievous look back. Two tree surgeons have lowered their saws and removed their hats."
+ },
+ "bu26": {
+  "k": "third",
+  "i": 0,
+  "text": "Sea green, rope tan and sunset rose palette, ship's deck. A bosun in his thirties with a short beard, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, striped vest, tight white sailor trousers, mopping the deck, seen from behind, knowing grin back. The passengers have arranged their deckchairs in rows facing him, and one of them is selling snacks."
+ },
+ "bu27": {
+  "k": "third",
+  "i": 0,
+  "text": "Rose, brass and midnight palette, court ballroom. Three handsome court dancers in their thirties, all men, in embroidered waistcoats and bright pink hose, very round behinds, drop into the same low squat on the beat, seen from behind, small curved comic motion lines beside their hips. Beside them an earnest old bassoon player blows one enormous low note, and every wig in the room lifts off."
+ },
+ "bu28": {
+  "k": "third",
+  "i": 0,
+  "text": "Turquoise, coral and sand palette, lagoon beach. A handsome blue-skinned merman lifeguard in his thirties with fins on his forearms, broad muscular back, narrow waist, thick thighs, tiny bright red swimming trunks, big round muscular seat, standing hands on hips in ankle-deep water, seen from behind, heroic look back. Behind him a long queue of townsfolk is waiting to be rescued from water up to their ankles."
+ },
+ "bu29": {
+  "k": "third",
+  "i": 0,
+  "text": "Translucent rose, raspberry and silver palette, banquet hall. An elegant countess made entirely of clear pink jelly, tall jelly coiffure and a jelly ball gown with a very round wobbling bustle, all in one glistening piece, stands on a silver platter, seen from behind, gracious look back, candlelight glowing right through her. A row of dinner guests holds spoons and none of them dares."
+ },
+ "pi26": {
+  "k": "third",
+  "i": 0,
+  "text": "Cream, lavender and copper palette, cosy farmhouse kitchen in the evening. A man in his thirties, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, tight rolled-up shirt sleeves, snug grey trousers, apron tied in a bow at the back, washing dishes at the sink without being asked, seen from behind, gentle smile back. The window in front of him is completely full of admiring faces."
+ },
+ "pi27": {
+  "k": "third",
+  "i": 0,
+  "text": "Lilac, cream and gold palette, four-poster bedchamber full of flying feathers. A pillow-fight champion in her thirties with tousled honey hair, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, short lilac satin shorts and camisole, one foot on a heap of defeated opponents buried in pillows, a pillow over her shoulder, seen from behind, smug look back. One white flag waves from under the heap."
+ },
+ "pi29": {
+  "k": "third",
+  "i": 0,
+  "text": "Dusty lilac, cream and lamp gold palette, misty street at night. An elegant moth woman in her thirties, feathery antennae, huge soft patterned wings, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, cream velvet fur like a fitted gown, clinging to a tall street lamp, seen from behind, dreamy look back. Every gentleman in the street has walked into a different lamp post."
+ },
+ "pi30": {
+  "k": "third",
+  "i": 0,
+  "text": "Plum, ivory and stage gold palette, small theatre. A fan dancer in her thirties with a dark bob, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, holding two huge white ostrich-feather fans out to the sides, violet sequinned corset, short frilled shorts, seamed stockings, long gloves, heels, seen from behind on stage, sly look back. The front row is covered in feathers and nobody has blinked."
+ },
+ "st26": {
+  "k": "third",
+  "i": 0,
+  "text": "Ember orange, brass and night blue palette, smoky street. A fire captain in his thirties, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, shirtless with soot on his back, brass helmet, braces, tight dark fireproof trousers, climbing a ladder with a rescued cat under one arm, seen from behind, heroic look back. In every window of the street a perfectly safe resident is waving for help."
+ },
+ "st27": {
+  "k": "third",
+  "i": 0,
+  "text": "Steel, copper and velvet blue palette, armourer's shop. A woman warrior in her thirties with a dark braid tries on a short glittering chainmail dress over brown leather leggings, very round hips, seen from behind in front of a tall mirror, doubtful look over her shoulder. The armourer proudly holds up a very small pair of pliers, and his apprentice is hiding behind a shield."
+ },
+ "st28": {
+  "k": "third",
+  "i": 0,
+  "text": "Storm grey, silver and pale gold palette, battlefield under parting clouds. A valkyrie in her thirties with long white-blonde hair and a winged helmet, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, silver breastplate laced at the back, short pleated armoured skirt, winged boots, standing on a hill with a spear, seen from behind, stern look back. Below her the fallen warriors are sitting up, combing their beards and raising their hands."
+ },
+ "st29": {
+  "k": "third",
+  "i": 0,
+  "text": "Molten gold, steel blue and ember palette, treasure cave. A gorgeous dragon woman in her thirties, curling horns, small folded wings, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, gleaming steel-blue scales covering her like a fitted catsuit, long tail swept aside, sprawled on a mountain of gold coins, seen from behind, lazy look back. A row of knights has dropped its swords, shields and sacks, and is holding flowers."
+ },
+ "ma26": {
+  "k": "third",
+  "i": 0,
+  "text": "White marble, steam and brass palette, public bathhouse. A handsome athletic bather in his thirties with wet dark hair, wrapped in a white towel that is much too small for him, reaches for a high shelf of soap, seen from behind, polite look over his shoulder. An elderly attendant holds an empty towel rack and shrugs, and a row of old gentlemen in the pool has turned to look."
+ },
+ "ma27": {
+  "k": "third",
+  "i": 0,
+  "text": "Ivory, sage and dawn gold palette, quiet temple terrace. A woman yoga teacher in her thirties with a high bun, sage-green top and sage-green yoga leggings, graceful athletic figure with very round hips, holds a perfect lunge with her arms raised, seen from behind, serene look back. Behind her a whole class of robed students has toppled over like dominoes."
+ },
+ "ma28": {
+  "k": "third",
+  "i": 0,
+  "text": "Ivory, dove grey and stage gold palette, opera house. A ballet dancer in his thirties with dark hair, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, white tunic top, white ballet tights, frozen in a soaring leap, seen from behind, effortless look back. In the royal box forty pairs of opera glasses are aimed at exactly the same spot."
+ },
+ "ma29": {
+  "k": "third",
+  "i": 0,
+  "text": "Marble white, black and scarlet palette, grand courtroom. A gorgeous devil woman in her thirties with scarlet skin, neat black horns and a pointed tail, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, fitted black jacket, very tight black pencil skirt slit at the back, seamed stockings, heels, pacing before the bench with a scroll behind her back, seen from behind, razor-sharp smile back. The whole jury is leaning to the left to see better, and the judge has hammered his own thumb."
+ },
+ "gr26": {
+  "k": "third",
+  "i": 0,
+  "text": "Granite grey, moss and rust palette, village green. A warrior in her thirties with short copper hair, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, strong shoulders, cropped wool top, tight grey leggings, in a deep squat with a millstone across her shoulders, seen from behind, determined look back. The entire village sits on a wall keeping count on its fingers."
+ },
+ "gr27": {
+  "k": "third",
+  "i": 0,
+  "text": "Pine green, timber brown and frost palette, forest clearing. A woodcutter in his thirties with a blond beard, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, shirtless under braces, tight canvas trousers, swinging an axe, seen from behind, calm look back. A huge tree is falling straight through a picnic and none of the picnickers is looking at the tree."
+ },
+ "gr28": {
+  "k": "third",
+  "i": 0,
+  "text": "Arena sand, bronze and crimson palette, colosseum. A gladiator in his thirties with cropped hair, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, bronze shoulder guard, short leather battle skirt blown up over tight leather shorts, arms raised to the crowd, seen from behind. In the stands everybody is standing, and his defeated opponent is applauding from the ground."
+ },
+ "gr29": {
+  "k": "third",
+  "i": 0,
+  "text": "Labyrinth stone, torch amber and deep brown palette, maze corridor. A handsome minotaur man in his thirties, bull's head with a gold nose ring and long lashes, broad muscular human back, narrow waist, thick thighs, short tight leather battle kilt, big round muscular seat, tufted tail, leaning on the wall of a maze, seen from behind, brooding look back. A party of heroes has tied its ball of string into a neat bow and put it away."
+ },
+ "pe29": {
+  "k": "third",
+  "i": 0,
+  "text": "Apricot, gold and leaf green palette, orchard in late sun. A duchess in her thirties with loose auburn waves, freckles and a small crown askew, glamorous face, slim toned back, tiny waist, long toned legs, big round bubble-shaped seat, white blouse tied under the ribs, short frayed peach-coloured shorts, standing on an orchard ladder and reaching up for one perfect fruit, seen from behind, full figure, laughing look back. Below her six footmen hold out baskets in entirely the wrong places while fruit rains down around them."
+ },
+ "bu30": {
+  "k": "third",
+  "i": 0,
+  "text": "Hot rose, gold and midnight palette, royal ballroom. A woman court dancer in her thirties with a high black ponytail, gold top, pink sequinned shorts over shimmering tights and gold heels, drops into a low dance squat on the parquet, very round hips shaking, seen from behind, full figure, curved comic motion lines on both sides of her hips, triumphant look over her shoulder. The chandelier is swinging, the parquet has cracked in rings around her, and the king's wig has landed on the queen."
+ },
+ "pi28": {
+  "k": "third",
+  "i": 0,
+  "text": "Snow white, lilac and glacier blue palette, mountain ridge at dusk. A handsome towering yeti man covered in thick silky white fur, broad shoulders, narrow waist, thick thighs, big round fluffy seat, striding away across the snow, seen from behind, full figure, glancing back with one hand swinging. In the foreground four portrait painters at their easels are trembling so hard that every canvas shows only a white smear."
+ },
+ "st30": {
+  "k": "third",
+  "i": 0,
+  "text": "Polished steel, royal blue and torch gold palette, castle great hall. A knight in his thirties in a gleaming helmet with a raised visor and a breastplate, handsome face, strong jaw, broad shoulders, narrow waist, muscular back, thick thighs, big round muscular seat, skin-tight blue leather trousers, twerking in a low squat on top of a great round table, seen from behind, full figure, curved comic motion lines bouncing on both sides of his seat, proud look back. The other knights sit around the table holding on to their goblets, and one of them is weeping with joy."
+ },
+ "ma30": {
+  "k": "third",
+  "i": 0,
+  "text": "Sandstone, turquoise and lapis gold palette, torchlit pyramid tomb. An ancient queen in a tall gold headdress, a grown woman with golden-brown skin, wears a fitted gown made of wrapped white linen bandages, very round hips, the long loose end trailing far behind her, walking up to her throne, seen from behind, full figure, imperious look over her shoulder. Three tomb robbers are politely holding the loose end of the bandage, frozen, and their donkey has fainted."
+ },
+ "gr30": {
+  "k": "third",
+  "i": 0,
+  "text": "Moonlight silver, midnight blue and granite palette, hilltop standing stones under an enormous full moon. A handsome muscular werewolf man in his thirties, wolf head, shaggy grey fur, broad shoulders, narrow waist, thick thighs, torn denim shorts tight over a big round furry seat, bushy tail up, twerking in a low squat on a flat rock, seen from behind, full figure, curved comic motion lines bouncing on both sides of his seat, howling grin back. A mob of villagers has stopped with its torches raised, and is now waving them slowly from side to side."
+ }
+}
